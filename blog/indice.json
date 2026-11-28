@@ -322,6 +322,20 @@
         "49"
       ],
       "palabras": 1289
+    },
+    {
+      "slug": "inspeccion-periodica-de-la-instalacion-electrica-cada-cuanto",
+      "titulo": "Inspección periódica de la instalación eléctrica: cada cuánto y qué revisar",
+      "descripcion": "Plazos máximos de la AEA 90364-6 por tipo de inmueble, quién es responsable, qué se mide y qué lleva el informe periódico.",
+      "imagen": "blog/img/inspeccion-periodica-de-la-instalacion-electrica-cada-cuanto.png",
+      "creada": "2026-11-28T19:15:50-03:00",
+      "publicar": "2026-11-29T19:00:00-03:00",
+      "fichas": [
+        "70",
+        "12",
+        "49"
+      ],
+      "palabras": 1353
     }
   ]
 }

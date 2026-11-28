@@ -80,3 +80,4 @@ La rutina lee esta lista para no repetir temas.
 - 2026-11-26 · Sección del conductor PE según la sección de fase · CONEXIÓN · posts/2026-11-26-seccion-pe.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=4004219087390592854
 - 2026-11-27 · Medición de resistencia de aislación: cómo se hace y valor mínimo · CONEXIÓN · posts/2026-11-27-resistencia-aislacion.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=9023812501062697727
 - 2026-11-28 · NO PROGRAMADO · fin de semana
+- 2026-11-29 · NO PROGRAMADO · fin de semana
