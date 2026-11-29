@@ -81,3 +81,4 @@ La rutina lee esta lista para no repetir temas.
 - 2026-11-27 · Medición de resistencia de aislación: cómo se hace y valor mínimo · CONEXIÓN · posts/2026-11-27-resistencia-aislacion.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=9023812501062697727
 - 2026-11-28 · NO PROGRAMADO · fin de semana
 - 2026-11-29 · NO PROGRAMADO · fin de semana
+- 2026-11-30 · NO PROGRAMADO · cupo de 20 del mes cubierto
