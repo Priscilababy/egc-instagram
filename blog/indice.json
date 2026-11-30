@@ -336,6 +336,22 @@
         "49"
       ],
       "palabras": 1353
+    },
+    {
+      "slug": "tablero-de-bombas-en-edificios-alternancia-flotantes-y-puesta-a-tierra",
+      "titulo": "Tablero de bombas en edificios: alternancia, flotantes y puesta a tierra",
+      "descripcion": "Cómo se arma el tablero de bombas de un edificio: dos bombas que se alternan, flotantes en MBTS, protección de cada motor y la cañería al PE.",
+      "imagen": "blog/img/tablero-de-bombas-en-edificios-alternancia-flotantes-y-puesta-a-tierra.png",
+      "creada": "2026-11-30T19:18:09-03:00",
+      "publicar": "2026-12-01T19:00:00-03:00",
+      "fichas": [
+        "27",
+        "05",
+        "10",
+        "25",
+        "06"
+      ],
+      "palabras": 1361
     }
   ]
 }
