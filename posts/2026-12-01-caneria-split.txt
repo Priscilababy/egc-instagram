@@ -1,0 +1,23 @@
+Antes de cortar el cobre, fijate en el manual qué diámetros, qué largo y qué desnivel admite ese split.
+
+La cañería une la unidad interior con la exterior: un caño fino para el líquido y uno grueso para el gas. Los diámetros, el largo y el desnivel los fija el fabricante para cada modelo.
+
+Cómo se dimensiona:
+- Diámetros orientativos (líquido / gas): equipo 09 (unas 2.250 frig/h) 1/4" y 3/8"; equipos 12 y 18, 1/4" y 1/2"; equipo 22 (unas 5.500 frig/h) 5/8" en el gas y 1/4" o 3/8" en el líquido, según la marca.
+- Largo máximo por equipo: en los manuales que revisamos va de 10 a 25 m.
+- Desnivel máximo entre unidades: de 5 a 10 m (en multisplit puede llegar a 15 m).
+- El equipo viene cargado para un largo de cañería, en general 5 m. Cada metro de más lleva gas adicional: entre 15 y 30 g por metro según el manual.
+- Manda siempre la tabla del manual del modelo que estás instalando.
+
+Lo que se olvida en obra:
+- Caño de cobre para refrigeración, sin costura, nuevo, limpio y seco. Espesor de pared según el manual (por ejemplo, 0,8 mm hasta 1/2" y 1 mm en 5/8").
+- Aislar los dos caños, no solo el de gas.
+- Hay manuales que piden un largo mínimo (3 m, para bajar ruido y vibración) y otros que piden trampa de aceite en el tramo vertical cuando el desnivel supera 5 m.
+- Curvar con curvador, radio mínimo 10 cm: un caño aplastado es una restricción.
+- El gas adicional y los metros extra son material y mano de obra aparte: ponelos en el presupuesto.
+
+Marco: manual de instalación del fabricante y buenas prácticas del oficio.
+
+Guardalo para la próxima instalación. ¿Cuál es el tramo más largo de cañería que te tocó hacer en un split?
+
+#aireacondicionado #refrigeracion #instaladores #split #electricistas #cobre #instalaciondesplit
