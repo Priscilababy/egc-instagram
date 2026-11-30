@@ -13,7 +13,7 @@ Lo que se olvida en obra:
 - Caño de cobre para refrigeración, sin costura, nuevo, limpio y seco. Espesor de pared según el manual (por ejemplo, 0,8 mm hasta 1/2" y 1 mm en 5/8").
 - Aislar los dos caños, no solo el de gas.
 - Hay manuales que piden un largo mínimo (3 m, para bajar ruido y vibración) y otros que piden trampa de aceite en el tramo vertical cuando el desnivel supera 5 m.
-- Curvar con curvador, radio mínimo 10 cm: un caño aplastado es una restricción.
+- Curvar con curvador, respetando el radio mínimo del manual (por ejemplo, 10 cm): un caño aplastado es una restricción.
 - El gas adicional y los metros extra son material y mano de obra aparte: ponelos en el presupuesto.
 
 Marco: manual de instalación del fabricante y buenas prácticas del oficio.
