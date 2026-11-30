@@ -278,13 +278,31 @@ Códigos usados en las fichas 14 a 22 entre paréntesis.
 | IRAM 2379, 2.ª edición 2008-12-30 (24 págs.) | **PRIMARIA** | 72 | Clasificación TN-S, TN-C-S, TN-C, TT e IT. No fija valores de resistencia ni elige el esquema de la vivienda (manda la AEA 770: TT). Remite a IRAM 2281-1, 2281-2 y 2281-3, que no están en esta biblioteca. |
 | IRAM 2073, 3.ª edición 2009-11-12 (17 págs., escaneada) | **PRIMARIA** | 73 | Fichas (machos) 2P+T de 10 A y 20 A, 250 V. Medidas, colores de bornes y posición de espigas vista desde las espigas. Se apoya en IRAM-NM 60884-1, que no está en esta biblioteca. **No** es la norma del tomacorriente (IRAM 2071). |
 
+## Lote 32 · proyecto final de carrera UTN, Escuela Técnica N° 6 (recibido el 2026-11-30)
+
+| Documento | Estado | Ficha | Notas |
+|---|---|---|---|
+| Cabral, D., *Instalación Eléctrica de Escuela Técnica N° 6, San José (E. R.)*, PFC Ingeniería Electromecánica, UTN FRCU, 2018 (366 págs. con anexos). Tutor: Ing. J. M. Morales | **SECUNDARIA de confianza** | 74 a 81 | Proyecto completo de un edificio escolar: típicos, cargas, sección, caída de tensión, cortocircuito, selectividad, DPS, malla de tierra (Schwarz), pararrayos, bandejas, tableros y factor de potencia. Base: AEA 90364-7-771 (2006). **No** es vivienda. |
+
+**No usar del proyecto** (detalle en cada ficha):
+- La cita "AEA 90364-7-701" como norma general (es la de baños). Las tablas que usa son de la 771.
+- Diferenciales clase AC en obra nueva (no aptos desde la 770 2026 en vivienda).
+- 3 × 380 / 220 V como tensión normalizada (hoy 400 / 230 V).
+- "Resolución N° 206/08" que exige 10 Ω: no identificada.
+- Tiempo de desconexión de 0,01 s para U0 = 220 V en TT (corresponde 0,06 s, ficha 76).
+- Totales de potencia del taller de hojalatería de la planilla 4 (ficha 75).
+- Cuenta de módulos del tablero TTBE1: da 38,4, no 32 (ficha 80).
+- Selectividad 300 / 500 mA entre diferenciales: no cumple la relación de 2 veces del propio proyecto (ficha 77).
+- Método de pararrayos con coeficientes C2-C5 y eficiencia E: reemplazado por AEA 92305 / IEC 62305 (ficha 79).
+- Marcas y códigos de productos.
+
 ## Normas citadas que **no** están en esta biblioteca
 
 Si un tema depende de ellas, verificar en fuente oficial antes de afirmar:
 - AEA 90364 partes 1 a 5 (reglas generales; por ejemplo, dónde va la llave unipolar). La Parte 6 (verificaciones, incluida la prueba de polaridad 613.8) **ya está incorporada** en la ficha 70 (Lote 30).
 - AEA 90364-7-701: **ya incorporada** completa en la ficha 37 (edición 2012, Lote 5).
 - AEA 95150 (acometida, pilar y medición). Las fichas de Edenor y Edesur (ficha 53) cubren el pilar T1 de cada distribuidora, no la AEA 95150.
-- AEA 92305 (protección contra rayos).
+- AEA 92305 (protección contra rayos). La ficha 79 explica el método viejo; no reemplaza a esta norma.
 - IRAM 2071 (tomacorrientes 2P+T: posición de los bornes). La ficha (macho) sí está: IRAM 2073 en la ficha 73.
 - IEC 61008 / 61009 (diferenciales), IEC 60898-1 (termomagnéticas).
 - AEA 90364-3 (influencias externas, AQ), 90364-4-43 (sobrecorrientes), 90364-4-44 (sobretensiones, 442 y 443), 90364-5 (sección 558 motores, 552), 90364-8 (eficiencia energética), 90364-7-790 (estaciones de servicio). Citadas en el Lote 3.

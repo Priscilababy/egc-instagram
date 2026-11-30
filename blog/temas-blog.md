@@ -112,3 +112,13 @@ Ya publicadas a mano (no repetir): 4 protecciones de una vivienda · curvas B, C
 - [ ] Esquemas de conexión a tierra TT, TN e IT: qué significa cada letra y cuál corresponde a una vivienda · fichas: 72, 06, 35
 - [ ] Fichas 2P+T de 10 A y 20 A según IRAM 2073: medidas, colores de los bornes y diferencias con el tomacorriente · fichas: 73, 03
 - [ ] Símbolos de motores, transformadores, inversores y baterías para el unifilar (IRAM 2010 Parte VI) · fichas: 71, 38
+- [ ] Cómo se proyecta la instalación eléctrica de un edificio: los 12 pasos de un proyecto de ingeniería · fichas: 74, 75, 76
+- [ ] Caída de tensión: fórmula, ejemplos resueltos y cuándo subir de sección · fichas: 75, 04
+- [ ] Corriente de cortocircuito por el método de las impedancias, explicada para instaladores · fichas: 76, 26
+- [ ] Selectividad entre diferenciales y termomagnéticas: reglas y un error común en proyectos · fichas: 77, 05
+- [ ] Cómo elegir un DPS: ubicación, largo de conexión y corriente máxima de descarga · fichas: 77, 24
+- [ ] Malla de puesta a tierra con jabalinas: cálculo con la fórmula de Schwarz y por qué igual hay que medir · fichas: 78, 32, 34
+- [ ] ¿Mi edificio necesita pararrayos? Cómo se calcula la frecuencia de rayos (y qué cambió con la AEA 92305) · fichas: 79
+- [ ] Bandejas portacables: cómo calcular el ancho y reglas de montaje · fichas: 80
+- [ ] Corrección del factor de potencia en talleres y comercios: medición, kVAr y programación del regulador · fichas: 81, 28
+
