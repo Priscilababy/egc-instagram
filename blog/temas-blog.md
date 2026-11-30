@@ -109,3 +109,6 @@ Ya publicadas a mano (no repetir): 4 protecciones de una vivienda · curvas B, C
 - [ ] Conexión aérea de Edesur sobre la fachada, monofásica y trifásica: materiales, alturas y errores que rechazan la inspección · fichas: 68, 53, 55
 - [ ] Tarifa 2 en Edesur: medición directa o indirecta, gabinetes, pilar y tablero del cliente · fichas: 68
 - [ ] Pilar de obra en Edenor y Edesur: qué pide el ENRE, qué medidas usar y cómo renovar la certificación anual · fichas: 69, 59
+- [ ] Esquemas de conexión a tierra TT, TN e IT: qué significa cada letra y cuál corresponde a una vivienda · fichas: 72, 06, 35
+- [ ] Fichas 2P+T de 10 A y 20 A según IRAM 2073: medidas, colores de los bornes y diferencias con el tomacorriente · fichas: 73, 03
+- [ ] Símbolos de motores, transformadores, inversores y baterías para el unifilar (IRAM 2010 Parte VI) · fichas: 71, 38

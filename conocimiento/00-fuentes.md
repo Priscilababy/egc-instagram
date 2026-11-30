@@ -270,6 +270,14 @@ Códigos usados en las fichas 14 a 22 entre paréntesis.
 |---|---|---|---|
 | AEA 90364-6, 3.ª edición 2025 (ISBN 978-987-1975-88-4), PDF pasado por Fran | **PRIMARIA** | 70 | Verificación inicial y periódica, tablas 613.I (aislación) y 613.II (diferenciales), muestreo IRAM 15-1, frecuencias (622), informes, mantenimiento y manual de operaciones. Desde este lote, la AEA 90364-6 **sí** está en la biblioteca. Aislación ≥ 1 MΩ: difiere de la ficha 12 (770 ed. 2017, 0,5 MΩ). |
 
+## Lote 31 · normas IRAM de símbolos, tierra y fichas (recibido el 2026-11-30)
+
+| Documento | Estado | Ficha | Notas |
+|---|---|---|---|
+| IRAM 2010 Parte VI, "Símbolos para generación, transformación y conversión de energía eléctrica", diciembre 1990 (20 págs., escaneada). El archivo se llamaba "parte 4" | **PRIMARIA** (con reservas de vigencia) | 71 | Equivale a IEC 617-6 (1983), hoy IEC 60617. Motores, transformadores, inversor, rectificador, baterías y generador fotovoltaico para unifilares. No sirve para el plano de planta. Derechos de IRAM: no subir el PDF. |
+| IRAM 2379, 2.ª edición 2008-12-30 (24 págs.) | **PRIMARIA** | 72 | Clasificación TN-S, TN-C-S, TN-C, TT e IT. No fija valores de resistencia ni elige el esquema de la vivienda (manda la AEA 770: TT). Remite a IRAM 2281-1, 2281-2 y 2281-3, que no están en esta biblioteca. |
+| IRAM 2073, 3.ª edición 2009-11-12 (17 págs., escaneada) | **PRIMARIA** | 73 | Fichas (machos) 2P+T de 10 A y 20 A, 250 V. Medidas, colores de bornes y posición de espigas vista desde las espigas. Se apoya en IRAM-NM 60884-1, que no está en esta biblioteca. **No** es la norma del tomacorriente (IRAM 2071). |
+
 ## Normas citadas que **no** están en esta biblioteca
 
 Si un tema depende de ellas, verificar en fuente oficial antes de afirmar:
@@ -277,9 +285,9 @@ Si un tema depende de ellas, verificar en fuente oficial antes de afirmar:
 - AEA 90364-7-701: **ya incorporada** completa en la ficha 37 (edición 2012, Lote 5).
 - AEA 95150 (acometida, pilar y medición). Las fichas de Edenor y Edesur (ficha 53) cubren el pilar T1 de cada distribuidora, no la AEA 95150.
 - AEA 92305 (protección contra rayos).
-- IRAM 2071 (tomacorrientes 2P+T: posición de los bornes).
+- IRAM 2071 (tomacorrientes 2P+T: posición de los bornes). La ficha (macho) sí está: IRAM 2073 en la ficha 73.
 - IEC 61008 / 61009 (diferenciales), IEC 60898-1 (termomagnéticas).
 - AEA 90364-3 (influencias externas, AQ), 90364-4-43 (sobrecorrientes), 90364-4-44 (sobretensiones, 442 y 443), 90364-5 (sección 558 motores, 552), 90364-8 (eficiencia energética), 90364-7-790 (estaciones de servicio). Citadas en el Lote 3.
 - IEC 61643-11 (DPS), IEC 60038 (tensiones normalizadas), IEC 60721 (condiciones ambientales), IEC 60034-1 (motores).
-- IRAM 2379 (esquemas de conexión a tierra), IRAM 2004 (conductores de cobre desnudo).
+- IRAM 2379 (esquemas de conexión a tierra): **ya incorporada** en la ficha 72 (Lote 31). IRAM 2281-1, 2281-2 y 2281-3 (puesta a tierra), IRAM-NM 60884-1 (fichas y tomacorrientes, requisitos generales), IRAM 2004 (conductores de cobre desnudo).
 - Resolución SRT 900/2015 (texto completo), Ley 19.587 y Decreto 351/79.

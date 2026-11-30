@@ -84,6 +84,9 @@ Las armó Claude leyendo los documentos que juntó Fran. Los documentos original
 | [68-edesur-fachada-aerea-y-t2.md](68-edesur-fachada-aerea-y-t2.md) | Edesur T1 aérea sobre fachada (mono y tri) y Tarifa 2 aérea y subterránea (medición directa e indirecta hasta 100 kW); altura de la caja de medidor |
 | [69-enre-pilar-de-obra-380-2015-y-dci.md](69-enre-pilar-de-obra-380-2015-y-dci.md) | Pilar de obra: página del ENRE, Res. ENRE 380/2015, formulario DCI de pilar de obra (inicial o anual) y criterio de medidas |
 | [70-aea-90364-6-verificacion-inicial-y-periodica.md](70-aea-90364-6-verificacion-inicial-y-periodica.md) | AEA 90364-6 (2025): orden de pruebas, continuidad y muestreo IRAM 15-1, aislación ≥ 1 MΩ, tiempos del diferencial, medición de la jabalina, frecuencia de revisión por tipo de inmueble, informes y manual de operaciones |
+| [71-iram-2010-6-simbolos-maquinas-transformadores-convertidores.md](71-iram-2010-6-simbolos-maquinas-transformadores-convertidores.md) | IRAM 2010 Parte VI (1990): símbolos de motores, transformadores, inversor, rectificador, baterías y generador fotovoltaico para unifilares |
+| [72-iram-2379-esquemas-de-conexion-a-tierra.md](72-iram-2379-esquemas-de-conexion-a-tierra.md) | IRAM 2379 (2008): qué significan TN-S, TN-C-S, TN-C, TT e IT; red TN-C que alimenta una casa TT; tabla de CEM |
+| [73-iram-2073-fichas-2p-t-10-y-20-a.md](73-iram-2073-fichas-2p-t-10-y-20-a.md) | IRAM 2073 (2009): fichas 2P+T de 10 y 20 A: medidas, colores de bornes, posición de espigas vista desde las espigas |
 
 ## Avisos sobre temas de `temas.md`
 
@@ -109,7 +112,7 @@ Antes de armar estos temas, leé la ficha indicada. Algunos cambian por completo
 - **Frigorías por m²:** no hay una regla oficial en esta biblioteca; no publicar una cifra como norma → ficha 15.
 - **Ordenanza de Rosario 3419/83:** dice retorno negro, fase roja y tierra desnuda. Sigue publicada, pero técnicamente la AEA vigente la supera: **no usar** como fuente técnica → ficha 00.
 - **Extractor de baño:** puede ir en el circuito de iluminación (cuenta como boca de iluminación) → ficha 08. Caudal orientativo → ficha 21. Las zonas del baño están en la AEA 90364-7-701, que **no** está en esta biblioteca.
-- **Tomacorriente con descarga a tierra:** la posición de cada borne es de IRAM 2071, que **no** está en esta biblioteca. Verificar antes de dibujar.
+- **Tomacorriente con descarga a tierra:** la posición de las espigas de la **ficha** está en la ficha 73 (IRAM 2073). La del **tomacorriente** es de IRAM 2071, que **no** está en esta biblioteca. Verificar antes de dibujar.
 - **Selectividad, DPS, protector de tensión:** fichas 05 y 06.
 - **Timbre / portero:** MBTF o MBTS cambian si las masas van a tierra → ficha 10.
 
@@ -128,7 +131,7 @@ Las fichas 23 a 30 salen de **artículos de revista** (fuente SECUNDARIA). Si ch
 - **Cláusulas 771, 558, 443:** las citan los artículos pero no están verificadas en esta biblioteca; citar "reglamentación AEA 90364".
 - **Purgado de bomba:** usar el orden corregido de la ficha 27 (todas las tapas puestas antes de encender, nunca en seco).
 - **Baños, cocinas y lavaderos (701):** usar la ficha 37 (edición 2012). Tomas y llaves de 220 V solo en **zona 3**. Termotanque con **conexión fija**, nunca con ficha. **No afirmar** que hay zona 2 alrededor de la pileta de cocina o de lavar: las figuras B.6 y B.7 solo dibujan zonas 0 y 1. No usar medidas de la edición 2002 (zona 3 de 2,40 m, lavatorio con 60 cm de alto).
-- **Símbolos:** plano de planta (bocas, llaves, tomas, tableros) → ficha 43 (IRAM 2010 Sección IV). Esquemas y unifilares → ficha 38 (IRAM 2010 Parte III). En vivienda, toma siempre con tierra (A 2920). No inventar un símbolo único de diferencial o de termomagnética.
+- **Símbolos:** plano de planta (bocas, llaves, tomas, tableros) → ficha 43 (IRAM 2010 Sección IV). Motores, transformadores, inversor, baterías y FV en unifilares → ficha 71 (IRAM 2010 Parte VI). Esquemas y unifilares → ficha 38 (IRAM 2010 Parte III). En vivienda, toma siempre con tierra (A 2920). No inventar un símbolo único de diferencial o de termomagnética.
 - **Planos:** formato, rótulo, líneas, escalas y cotas → ficha 44 (normas IRAM de dibujo técnico).
 - **Manual de Córdoba (fichas 39 a 42):** es fuente SECUNDARIA basada en la 771. Antes de usar un número de esas fichas, revisar la lista "No usar del manual" en `00-fuentes.md` (Lote 7). Si una ficha 01 a 12 dice otra cosa, gana la ficha 01 a 12.
 - **Temas vigentes, no viejos:** no hacer posteos ni notas sobre tecnología en desuso (tubos y lámparas fluorescentes, incandescentes, halógenas, balastos, cables y prácticas reemplazadas). Si una ficha trae algo viejo, usarlo solo como contexto. Antes de elegir un tema, preguntarse si un electricista lo instala hoy.
@@ -139,3 +142,4 @@ Las fichas 23 a 30 salen de **artículos de revista** (fuente SECUNDARIA). Si ch
 - **Caja de medidor Edesur:** base a 1,20 m o más y borde superior a 1,80 m o menos (ficha 68). No decir "entre 1,20 y 1,80 m" sin aclarar a qué borde se mide.
 - **Pilar de obra:** no afirmar que es "igual al pilar definitivo". El ENRE remite a los requisitos constructivos de cada distribuidora (ficha 69). Diferencial en el tablero principal (reglamento 2024, ficha 59).
 - **Verificaciones y mediciones (ficha 70):** la AEA 90364-6 (2025) ya está en la biblioteca. Aislación de 220 V: ensayo a 500 V CC y **≥ 1 MΩ** (la ficha 12, 770 ed. 2017, dice 0,5 MΩ: si se cita, aclarar la edición). Frecuencias: decir "plazo máximo". En TT el tiempo de corte del diferencial se **recomienda** medir; en TN **se debe**. El botón de prueba no reemplaza la medición con instrumento.
+- **Esquemas de tierra (ficha 72):** la IRAM 2379 solo clasifica TN, TT e IT. En vivienda manda la AEA 770: **TT**. No unir neutro y PE en el tablero de la casa.
