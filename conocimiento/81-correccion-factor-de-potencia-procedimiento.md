@@ -1,7 +1,6 @@
-# 81 · Corrección del factor de potencia: medición, batería automática y programación del regulador (PFC UTN, Escuela Técnica N° 6)
+# 81 · Corrección del factor de potencia: medición, batería automática y programación del regulador
 
-Fuente: la misma de la ficha 74 (PFC UTN FRCU, 2018). Puntos 4.11 y 5.9 (págs. 82-86 y 118-123).
-Estado: **SECUNDARIA de confianza**. La parte de equipos sigue el catálogo de un fabricante. Complementa la ficha 28.
+Referencia: `00-fuentes.md`, Lote 32. Tablas de la AEA 90364-7-771 (2006) salvo aviso. Complementa la ficha 28.
 Aplica a edificios con motores y tarifa con cargo por energía reactiva. En una vivienda no se usa batería de capacitores.
 
 ## Qué es (5.9.1, pág. 118)
@@ -17,23 +16,23 @@ Aplica a edificios con motores y tarifa con cargo por energía reactiva. En una 
 
 ## Cómo se dimensiona cuando no se conocen las cargas (5.9.5, págs. 121-122)
 1. Poner en marcha la instalación.
-2. Medir con un **analizador de redes** en el tablero principal durante **7 días o más**, en época de actividad normal (pág. 121). El punto 4.11.3 (pág. 83) dice 15 días: el texto no es coherente. Usar "una semana como mínimo".
+2. Medir con un **analizador de redes** en el tablero principal durante **7 días o más**, en época de actividad normal (pág. 121).
 3. Registrar: potencia activa, potencia reactiva, cos φ y **distorsión armónica** (THD) de tensión y de corriente.
 4. Con la potencia activa (kW), el cos φ medido y el cos φ objetivo, sacar de una tabla el coeficiente. **Potencia de la batería (kVAr) = kW × coeficiente**.
 5. Elegir el tipo de equipo según los armónicos (abajo).
 
 **Seguridad para conectar el analizador (pág. 121):**
-- Revisar el instrumento: continuidad de los fusibles con multímetro y aislación con megóhmetro. El proyecto pide 1000 Ω/V. Para la instalación, el mínimo vigente es otro (ficha 70).
+- Revisar el instrumento: continuidad de los fusibles con multímetro y aislación con megóhmetro. Para los valores de aislación de la instalación, ver ficha 70.
 - Usar los elementos de protección personal.
 - Verificar **ausencia de tensión** en el punto de conexión y seccionar aguas arriba.
 - Respetar la **secuencia de fases** que indica el instrumento al colocar pinzas de tensión y de corriente.
 - Dejar el equipo en un lugar sin riesgo para las personas.
 - Al terminar, desconectar y bajar los datos a una PC.
 
-## Fórmula del coeficiente (no está en el proyecto)
-- La tabla del proyecto equivale a: **coeficiente = tan φ1 − tan φ2**. φ1 = ángulo actual. φ2 = ángulo objetivo.
+## Fórmula del coeficiente
+- La tabla de coeficientes equivale a: **coeficiente = tan φ1 − tan φ2**. φ1 = ángulo actual. φ2 = ángulo objetivo.
 - Ejemplo: de cos φ 0,80 a 0,95 → tan φ1 = 0,750 y tan φ2 = 0,329 → coeficiente **0,421**. 100 kW × 0,421 = **42 kVAr**.
-- Es la relación trigonométrica estándar. Se agrega para que la app pueda calcularla sin tabla.
+- Sirve para calcular sin tabla.
 
 ## Tipo de equipo según armónicos (pág. 123)
 - **Gh / Sn**: Gh = potencia total de cargas no lineales (variadores, soldadoras inverter, fuentes). Sn = potencia del transformador.
@@ -59,7 +58,7 @@ Datos a cargar en la puesta en marcha:
 - Q1 = potencia reactiva del primer escalón (VAr).
 - U = tensión entre fases (V).
 - RTI = relación del TI (por ejemplo 400/5 = 80).
-- Ejemplo de cálculo (no está en el proyecto): Q1 = 10 kVAr, U = 400 V, TI 400/5 → C/K = 10 000 / (1,732 × 400 × 80) = **0,18 A**.
+- Ejemplo: Q1 = 10 kVAr, U = 400 V, TI 400/5 → C/K = 10 000 / (1,732 × 400 × 80) = **0,18 A**.
 
 ## Avisos para posteos y para la app
 - Calculadora posible: **kVAr necesarios** con kW, cos φ actual y cos φ objetivo.

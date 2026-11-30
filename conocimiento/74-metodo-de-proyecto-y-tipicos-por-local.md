@@ -1,20 +1,16 @@
-# 74 · Proyecto eléctrico completo paso a paso: método y típicos por local (PFC UTN, Escuela Técnica N° 6)
+# 74 · Proyecto eléctrico paso a paso: método, típicos por local y planilla por circuito
 
-Fuente: Cabral, D., *Instalación Eléctrica de Escuela Técnica N° 6, San José (Entre Ríos)*, Proyecto Final de Carrera, Ingeniería Electromecánica, UTN Facultad Regional Concepción del Uruguay, 2018. Tutor: Ing. J. M. Morales (349 págs. + anexos). Código del proyecto: PFC-1611A. Páginas citadas: las impresas ("Página N de 349").
-Estado: **SECUNDARIA de confianza** (trabajo académico aprobado por la UTN). Se apoya en la **AEA 90364-7-771 (2006)** y en normas IRAM e IEC de 2018.
-Es un edificio **escolar** (aulas, talleres, oficinas), no una vivienda. En vivienda manda la AEA 770 (fichas 01 a 12 y 49 a 52).
-Fichas que salen de este proyecto: **74 a 81**.
+Referencia: `00-fuentes.md`, Lote 32. Tablas de la AEA 90364-7-771 (2006) salvo aviso.
 
-## Errores y desactualizaciones generales del proyecto
-- Cita la "AEA 90364-7-701" como norma general de instalaciones en inmuebles (págs. 9, 25, 63). Es un error: la 701 es la de baños (ficha 37). Las tablas que usa son de la **771**.
-- Usa diferenciales **clase AC**. Desde la AEA 770 edición 2026 el tipo AC es no apto en viviendas (fichas 49 y 50). En obra nueva, no copiar la clase AC.
+## Puntos desactualizados a corregir
+- La norma general de inmuebles es la **771** (o la 770 en vivienda). La 701 es solo baños, cocinas y lavaderos (ficha 37).
+- Diferencial **clase AC**: desde la AEA 770 edición 2026 es no apto en viviendas (fichas 49 y 50). En obra nueva usar tipo A o el que corresponda.
 - Las normas de tableros IEC 60439 fueron reemplazadas por la serie IEC 61439 (la 770 2026 la menciona, ficha 49).
-- Usa 3 × 380 / 220 V. La tensión normalizada hoy es 3 × 400 / 230 V (IEC 60038). Los resultados cambian poco.
-- Trae marcas y códigos de productos. No usarlos en posteos.
+- Los ejemplos usan 3 × 380 / 220 V. La tensión normalizada hoy es 3 × 400 / 230 V (IEC 60038). Los resultados cambian poco.
 
-## Orden de trabajo del proyecto (índice, págs. 2-3)
+## Orden de trabajo de un proyecto
 1. Relevar necesidades con los usuarios y ver instalaciones parecidas.
-2. Dividir el edificio en **sectores** (6: tres por planta).
+2. Dividir el edificio en **sectores** (por planta y por zona).
 3. Fijar los **típicos** de cada local: bocas, tomas, iluminación.
 4. Ubicar la acometida cerca del transformador de la distribuidora (pág. 10).
 5. Ubicar y dimensionar tableros: principal → seccionales → terminales.
@@ -26,8 +22,8 @@ Fichas que salen de este proyecto: **74 a 81**.
 11. Prever la corrección del factor de potencia (ficha 81).
 12. Armar el listado de materiales (pág. 87).
 
-## Típicos por local (criterio del proyecto, págs. 11-18)
-Son **criterios de este proyecto escolar**, no requisitos de la AEA. Los lux los toma del Manual AADL Tomo II.
+## Típicos por local (págs. 11-18)
+Son **criterios de diseño**, no requisitos de la AEA. Los lux salen del Manual AADL Tomo II.
 
 | Local | Bocas de iluminación | Lux promedio | Tomas (boca doble 2×10 A+T a 0,4 m) |
 |---|---|---|---|
@@ -46,7 +42,7 @@ Son **criterios de este proyecto escolar**, no requisitos de la AEA. Los lux los
 - Ventiladores de techo: van en el circuito de iluminación. Cada uno cuenta como una boca (pág. 11).
 - Computadoras: circuito de **tensión estabilizada (ATE)**, máximo 15 bocas dobles, tomas **rojos** (págs. 11-12).
 - Talleres: circuito aparte para extractores (pág. 18).
-- Iluminación calculada con software (DIALux). El autor lo prefiere al método del Manual AADL Tomo II por exactitud (pág. 39).
+- Iluminación: cálculo con software (DIALux) o con el método del Manual AADL Tomo II. El software da más exactitud (pág. 39).
 
 ## Alturas y distancias usadas (págs. 36-37)
 - Llaves junto a la puerta: caja a **1,1 m** del piso y a **0,15 m o menos** del marco.
@@ -63,11 +59,11 @@ Son **criterios de este proyecto escolar**, no requisitos de la AEA. Los lux los
 - **ATE:** alimentación de tensión estabilizada. 2200 VA por circuito.
 - **OCE:** circuitos de máquinas de taller (planillas 1 y 4).
 
-## Grado de electrificación del edificio (pág. 90)
+## Grado de electrificación de un edificio (pág. 90)
 - Sale de la Tabla 771.8.IV con superficie y potencia máxima simultánea.
 - Más de 150 m² y más de 12,2 kVA → grado **Superior**.
 - Cantidad de "locales" = potencia total ÷ 12,2 kVA. Con ese número se toma el coeficiente de simultaneidad de la Tabla 771.9.III. Se aplica en los tableros terminales.
-- Resultado: transformador de **200 kVA** para la escuela (pág. 91).
+- Ejemplo: un edificio de unos 4300 m² de planta con talleres necesitó un transformador de **200 kVA** (pág. 91).
 
 ## Codificación de tableros (págs. 20-21)
 - **T.P.1:** tablero principal.
@@ -77,16 +73,16 @@ Son **criterios de este proyecto escolar**, no requisitos de la AEA. Los lux los
 
 ## Condiciones ambientales y de uso (pág. 91, Tablas 771.11.I y II)
 - Ambiente normal en Argentina: AA4 (−5 a 40 °C), AB4, AD1, AQ2 (descargas atmosféricas indirectas), entre otras.
-- Escuela: BA4 (personas instruidas), BC3 (contacto frecuente con tierra), BD3 (alta densidad, evacuación fácil), BE2 (riesgo de incendio).
-- El proyecto usa cables **libres de halógenos** y canalizaciones no propagantes de llama (págs. 35 y 46).
+- Ejemplo de edificio educativo: BA4 (personas instruidas), BC3 (contacto frecuente con tierra), BD3 (alta densidad, evacuación fácil), BE2 (riesgo de incendio).
+- Con alta densidad de personas y riesgo de incendio conviene usar cables **libres de halógenos** y canalizaciones no propagantes de llama (págs. 35 y 46).
 
-## Planillas de cálculo (anexo 6.4, págs. 293-307)
-Cada circuito tiene una fila con estas columnas. Sirve como modelo para una calculadora:
+## Planilla de cálculo por circuito (págs. 293-307)
+Cada circuito lleva una fila con estas columnas. Sirve como modelo para una calculadora:
 - Tablero, circuito, locales, número de bocas, fase.
 - Potencia máxima simultánea (VA) y corriente (A).
 - Sección de fase y de PE (mm²), resistencia (Ω/km).
 - Corriente máxima de cortocircuito (kA).
-- Longitud del circuito y **longitud máxima de actuación** (m): largo hasta el cual la protección dispara por cortocircuito. El texto no da la fórmula: sale de tablas del fabricante.
+- Longitud del circuito y **longitud máxima de actuación** (m): largo hasta el cual la protección dispara por cortocircuito. Sale de tablas del fabricante.
 - Caída de tensión (%).
 - Termomagnética y diferencial elegidos.
-- Ejemplo recalculado y correcto (planilla 1, TTBE1): TUG de 2200 VA → 10 A, 2,5 mm², 18 m, ΔU = 1,54 %, termomagnética C 2 × 16 A, diferencial 2 × 25 A 30 mA.
+- Ejemplo recalculado y correcto: TUG de 2200 VA → 10 A, 2,5 mm², 18 m, ΔU = 1,54 %, termomagnética C 2 × 16 A, diferencial 2 × 25 A 30 mA.

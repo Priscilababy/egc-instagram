@@ -1,7 +1,6 @@
-# 80 · Canalizaciones, bandejas, canales en piso y tableros: reglas de montaje y cálculo de espacio (PFC UTN, Escuela Técnica N° 6)
+# 80 · Canalizaciones, bandejas, canales en piso y tableros: reglas de montaje y cálculo de espacio
 
-Fuente: la misma de la ficha 74 (PFC UTN FRCU, 2018). Puntos 3.4, 3.5, 4.3, 4.7, 4.8, 5.5 y 5.6 (págs. 19-28, 35-38, 65-75, 99-102) y Tablas 771.12.III y 771.12.VII (pág. 288).
-Estado: **SECUNDARIA de confianza**. Base AEA 90364-7-771 (2006). Para vivienda mandan las fichas 07 y 09.
+Referencia: `00-fuentes.md`, Lote 32. Tablas de la AEA 90364-7-771 (2006) salvo aviso. En vivienda: fichas 07 y 09.
 
 ## Cañerías y cajas (págs. 35-37 y 68)
 - Canalizaciones de material aislante, **no propagantes de llama**, baja emisión de humos, **libres de halógenos** (pág. 35).
@@ -48,7 +47,7 @@ Estado: **SECUNDARIA de confianza**. Base AEA 90364-7-771 (2006). Para vivienda 
 - K = coeficiente de apilamiento: **1,4** para cables de más de 2,5 mm²; **1,2** para cables de 2,5 mm² o menos.
 - e = reserva en % (de **15 a 30 %**).
 - Σn = suma de las secciones de los cables (mm²). El ejemplo toma esos datos del catálogo del cable.
-- Ejemplo del proyecto: Σn = 646 mm², K = 1,4, e = 20 % → **S = 1085 mm²**. Se elige la bandeja inmediata superior.
+- Ejemplo: Σn = 646 mm², K = 1,4, e = 20 % → **S = 1085 mm²**. Se elige la bandeja inmediata superior.
 
 ## Canales de cables en el piso de talleres (págs. 35-36)
 - Muros de ladrillo u hormigón. Piso de hormigón con tratamiento hidrófugo.
@@ -75,8 +74,8 @@ Estado: **SECUNDARIA de confianza**. Base AEA 90364-7-771 (2006). Para vivienda 
 - Reserva del **20 %** de la capacidad, en módulos de 18 mm.
 - Con interruptores de caja moldeada: 20 % de cada tipo de módulo y, como mínimo, lugar para **un interruptor de cada tipo** (771).
 - Cuenta: **Espacio = 1,2 × Σ(cantidad × ancho de cada aparato)**.
-- Ejemplo del proyecto (tablero TTBE1): 3 termomagnéticas bipolares + 3 diferenciales bipolares (4 pasos de 9 mm cada uno) + 1 termomagnética tetrapolar (8 pasos). Σ = 6 × 4 + 8 = 32 pasos.
-- **Error del proyecto:** escribe "Mód = 1,2 × 32 = 32". La cuenta correcta da **38,4 pasos de 9 mm** (unos 19 módulos de 18 mm). El gabinete elegido (39 módulos de 18 mm) igual alcanza.
+- Ejemplo: 3 termomagnéticas bipolares + 3 diferenciales bipolares (4 pasos de 9 mm cada uno) + 1 termomagnética tetrapolar (8 pasos). Σ = 6 × 4 + 8 = 32 pasos.
+- Resultado: 1,2 × 32 = **38,4 pasos de 9 mm** (unos 19 módulos de 18 mm). Se elige el gabinete inmediato superior.
 - No mezclar "pasos de 9 mm" con "módulos de 18 mm": un aparato bipolar de riel DIN ocupa 2 módulos de 18 mm.
 
 ## Avisos para posteos y para la app

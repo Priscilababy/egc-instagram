@@ -1,16 +1,14 @@
-# 78 · Puesta a tierra con malla y jabalinas: cálculo por la fórmula de Schwarz (PFC UTN, Escuela Técnica N° 6)
+# 78 · Puesta a tierra con malla y jabalinas: cálculo por la fórmula de Schwarz
 
-Fuente: la misma de la ficha 74 (PFC UTN FRCU, 2018). Puntos 3.6, 4.9 y 5.7 (págs. 30, 75-78, 103-110) y Tabla 771-C.VIII (pág. 289).
-Estado: **SECUNDARIA de confianza**. El método sale de la **IRAM 2281-1**, que **no** está en esta biblioteca.
-Es una malla para un edificio grande. En vivienda alcanza con la toma de tierra de las fichas 06, 23 y 31.
+Referencia: `00-fuentes.md`, Lote 32. Tablas de la AEA 90364-7-771 (2006) salvo aviso. El método es de la IRAM 2281-1, que no está en esta biblioteca.
 
-## Esquema y diseño (págs. 30 y 75-77)
+## Ejemplo de diseño: malla de 9 jabalinas (págs. 30 y 75-77)
 - Esquema **TT**: tierra de servicio (neutro de la distribuidora) y tierra de protección (masas) eléctricamente independientes.
 - Para asegurar el TT, la toma de tierra de protección se aleja de la de servicio más de **10 veces el radio equivalente** de la mayor (pág. 76; ver ficha 33).
 - **Malla de 20 × 20 m** con **9 jabalinas** separadas **10 m o más**, en el patio.
 - La malla llega a la **barra principal de tierra (BPT)** del tablero principal. La BPT es también la **barra equipotencial principal**.
 - A la BPT van todos los PE: masas, tableros, bornes de tierra de tomas, cajas, caños, bandejas y canalizaciones metálicas.
-- Jabalinas: cobre-acero IRAM 2309, **2 m** de largo, **5/8"** (15,8 mm según el texto; 14,6 mm según el listado de materiales).
+- Jabalinas: cobre-acero IRAM 2309, **2 m** de largo, **5/8"**.
 - Cabeza de la jabalina a **0,50 m bajo el nivel del suelo** (según IEC 60305, pág. 77).
 - Cable de la malla y bajada a la BPT: **cobre desnudo de 50 mm²**, enterrado a **0,50 m** (cálculo en ficha 76).
 - Unión cable-jabalina con **morsa** y **caja de inspección** a nivel del suelo en cada jabalina (pág. 78).
@@ -18,8 +16,17 @@ Es una malla para un edificio grande. En vivienda alcanza con la toma de tierra 
 
 ## Valores límite usados (pág. 107)
 - AEA 90364-7-771 (2006): tierra de protección **≤ 40 Ω**. Recomienda **< 10 Ω** para la tierra del pararrayos.
-- El proyecto adopta **≤ 10 Ω** citando una "resolución N° 206/08" que no identifica. **No verificada**: no citarla.
-- Para vivienda, el valor vigente es el de la AEA 770 2026: **≤ 100 Ω** con las condiciones de las fichas 49, 50 y 52.
+- Para vivienda, el valor vigente es el de la AEA 770 2026: **≤ 100 Ω** con las condiciones de las fichas 49, 50 y 52 (ver sección siguiente).
+
+## Relación con la AEA 770 edición 2026 (≤ 100 Ω)
+- **100 Ω es un máximo.** La malla del ejemplo da unos **0,55 Ω**: cumple con muchísimo margen. No hay que cambiar nada por ese límite.
+- Condición del TT: **Ra × IΔn ≤ 24 V** (ficha 05). Con 0,55 Ω y un diferencial de 300 mA da 0,17 V. Cumple aun con 500 mA.
+- También cumple el 40 Ω de la 771 (2006) y la recomendación de menos de 10 Ω para la tierra del pararrayos.
+- **Una sola jabalina ya alcanzaría los 100 Ω en ese suelo.** Estimación usual para una jabalina: R ≈ ρ / (2π × L) × ln(4L / d). Con ρ = 20 Ω·m, L = 2 m y d = 14,6 mm da unos **10 Ω**.
+- La malla grande se justifica por el **pararrayos**, la superficie del edificio y la equipotencialidad, no por el límite de 100 Ω.
+- **Punto a revisar: la independencia del TT.** Las tierras de servicio y de protección deben estar separadas más de 10 veces el radio equivalente (ficha 33). Una malla grande tiene un radio equivalente grande.
+- Aproximación usual para una malla: r ≈ √(A / π). Con 400 m² da unos 11 m. Habría que alejarla más de unos **110 m** de la tierra de servicio más cercana. La Tabla 771.3.II solo trae jabalinas: confirmar este valor con un profesional.
+- Si no se logra esa distancia, las tierras quedan unidas de hecho. Según la IRAM 2379 el esquema sigue siendo TT, pero sin la independencia que pide la AEA (ficha 72). En ese caso lo define el profesional a cargo.
 
 ## Fórmula de Schwarz (IRAM 2281-1, págs. 107-110)
 La resistencia de una malla con jabalinas es **menor** que cada parte sola, pero **mayor** que las dos en paralelo.
@@ -40,7 +47,7 @@ Datos:
 - A = área de la malla (m²). n = número de jabalinas. d2 = diámetro de la jabalina (m).
 - K1 y K2 = constantes de forma. Salen de las figuras F4 y F5 de la IRAM 2281-1 según la relación de lados a/b y la profundidad.
 
-**Ejemplo del proyecto (recalculado):**
+**Ejemplo (recalculado):**
 - ρ = 20 Ω·m (greda, precipitaciones normales). l1 = 120 m (6 tramos de 20 m). l2 = 2 m. h = 0,5 m. d1 = 0,008 m → h'' = 0,063 m. A = 400 m². n = 9. d2 = 0,0146 m. a/b = 1 → K1 = 1,32 y K2 = 5,5.
 - R1 = **0,57 Ω**. R2 = **1,25 Ω**. R12 = **0,44 Ω**.
 - **R = (0,57 × 1,25 − 0,44²) / (0,57 + 1,25 − 2 × 0,44) = 0,55 Ω**.
@@ -65,4 +72,4 @@ Datos:
 ## Avisos para posteos y para la app
 - Calculadora posible: resistencia de una malla con jabalinas por Schwarz. Pedir K1 y K2 o fijarlos para mallas cuadradas a 0,5 m (1,32 y 5,5) con aviso.
 - Mensaje para obra: "la cuenta da una idea; el valor que vale es el medido".
-- No publicar "hay que llegar a 10 Ω": la cita del proyecto no está verificada.
+- No publicar "hay que llegar a 10 Ω" como exigencia general para la tierra de protección.
