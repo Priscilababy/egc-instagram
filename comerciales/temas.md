@@ -14,8 +14,8 @@ No prometer nada que la landing no diga. No usar la palabra AAIERIC.
 - [x] Cómputo de materiales: la lista para el corralón, con tildado de lo comprado
 - [x] Aceptación online: el cliente acepta desde un link y el presupuesto pasa solo a Aceptado
 - [x] Cobros y saldos: anticipos, pagos parciales y lo que falta cobrar, a la vista
-- [ ] Funciona sin conexión: en la obra sin señal, se sincroniza solo después
-- [ ] Constancia de garantía por escrito: 6 meses, 1 año o 2 años por trabajo
+- [x] Funciona sin conexión: en la obra sin señal, se sincroniza solo después
+- [x] Constancia de garantía por escrito: 6 meses, 1 año o 2 años por trabajo
 - [ ] "El presupuesto que tardás dos días en mandar, ya lo ganó otro"
 - [ ] Ítems que se escapan y se comen la ganancia: visita, canalización a la vista, imprevistos
 - [ ] Qué incluye y qué no incluye el precio, escrito en el PDF: menos discusiones después
