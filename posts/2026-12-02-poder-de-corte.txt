@@ -1,4 +1,4 @@
-Una termomagnética de 10 kA no corta 10 kA "para siempre": su poder de corte de servicio es 7,5 kA.
+Una termomagnética de 10 kA tiene dos poderes de corte: Icn 10 kA e Ics 7,5 kA. ¿Sabés cuál es cuál?
 
 El poder de corte es la corriente de cortocircuito que la termomagnética puede interrumpir. La IEC 60898-1, la norma de las termomagnéticas domiciliarias, define dos valores y conviene no confundirlos.
 
