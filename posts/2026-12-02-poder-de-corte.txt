@@ -1,0 +1,21 @@
+Una termomagnética de 10 kA no corta 10 kA "para siempre": su poder de corte de servicio es 7,5 kA.
+
+El poder de corte es la corriente de cortocircuito que la termomagnética puede interrumpir. La IEC 60898-1, la norma de las termomagnéticas domiciliarias, define dos valores y conviene no confundirlos.
+
+Qué significa cada uno:
+- Icn, poder de corte asignado: lo máximo que la termomagnética puede cortar en el ensayo de la norma.
+- Ics, poder de corte de servicio: lo que corta en un ensayo con varias maniobras y después sigue apta para el servicio normal.
+- Relación entre los dos (IEC 60898-1): con Icn de hasta 6 kA, Ics = Icn (3 kA, 4,5 kA y 6 kA quedan iguales).
+- Con Icn de más de 6 kA y hasta 10 kA, Ics es el 75 % de Icn, con un mínimo de 6 kA. Ejemplo: Icn 10 kA da Ics 7,5 kA.
+
+Detalles que se olvidan en obra:
+- Regla de elección: el poder de corte de cada termomagnética tiene que ser mayor que la corriente de cortocircuito máxima del punto donde se instala. Más cerca del transformador, más cortocircuito.
+- La AEA 90364-7-770 (viviendas) se aplica con un cortocircuito presunto de hasta 10 kA en el origen de la instalación. Si es mayor, corresponde la AEA 90364-7-771.
+- En el tablero principal del pilar, la distribuidora fija un poder de corte mínimo según la ficha de conexión que corresponda (en Edenor, 3.000 o 4.500 A en monofásico). Se toma de esa ficha, no "a ojo".
+- El diferencial tiene poca capacidad de ruptura: hay que verificar que soporte el cortocircuito del lugar o que quede protegido según indique su fabricante.
+
+Marco: reglamentación AEA 90364 e IEC 60898-1. Termomagnéticas bipolares, con los dos polos protegidos, y diferencial de 30 mA en todos los circuitos terminales.
+
+Guardalo para la próxima instalación. ¿Revisás el poder de corte cuando comprás las termomagnéticas o solo mirás el calibre?
+
+#electricistas #instalacioneselectricas #AEA90364 #electricidad #oficioelectrico #termomagnetica #tablero #cortocircuito
