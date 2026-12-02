@@ -1,0 +1,22 @@
+Si el cable del motor se elige con la corriente justa de la placa, quedó corto.
+
+El circuito de un motor de instalación fija (bomba, portón, compresor, máquina de taller) no se calcula igual que una carga común: el motor arranca, se exige y a veces trabaja horas seguidas.
+
+Cómo se conecta:
+- En el tablero, un seccionador que se pueda bloquear con candado en abierto.
+- Protección contra cortocircuito y una protección de sobrecarga propia del motor. La termomagnética y el fusible no sirven como protección de sobrecarga del motor.
+- Cable que admita al menos el 125 % de la corriente nominal del motor. Ejemplo: motor de 8 A de placa, cable que admita 10 A o más.
+- Si el motor arranca solo (flotante, presostato, reloj) o no se ve desde el tablero, otro seccionador bloqueable junto al motor.
+- La maniobra corta fase y neutro en monofásico, o todas las fases a la vez en trifásico.
+- Carcasa del motor al conductor de protección (PE).
+
+Detalles que se olvidan en obra:
+- Varios motores en el mismo cable: 125 % de la corriente del más grande más la nominal de los demás.
+- El candado es para trabajar tranquilo: si alguien puede cerrar el seccionador mientras tenés las manos en la bomba, no sirve.
+- Además del 125 %, verificá la caída de tensión: 5 % en fuerza motriz (AEA 770, edición 2026). En el arranque se acepta más si el equipo lo admite.
+
+Marco: reglamentación AEA 90364. Diferencial de 30 mA en el circuito y masas a tierra.
+
+Guardalo para la próxima instalación. ¿Ponés seccionador junto a la bomba o solo en el tablero?
+
+#electricistas #instalacioneselectricas #AEA90364 #electricidad #oficioelectrico #motoreselectricos #bombadeagua
