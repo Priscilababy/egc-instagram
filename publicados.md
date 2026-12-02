@@ -84,3 +84,4 @@ La rutina lee esta lista para no repetir temas.
 - 2026-11-30 · NO PROGRAMADO · cupo de 20 del mes cubierto
 - 2026-12-01 · Diámetros de cañería, largo máximo y desnivel de un split · CONEXIÓN (AIRE) · posts/2026-12-01-caneria-split.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=-5788356713062971585
 - 2026-12-02 · Poder de corte de la termomagnética: Icn e Ics · CONEXIÓN · posts/2026-12-02-poder-de-corte.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=7078721473779157743
+- 2026-12-03 · Motor: cable al 125 % y seccionador con candado para mantenimiento · CONEXIÓN · posts/2026-12-03-motor-125-seccionador.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=-5626428021457204390
