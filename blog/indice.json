@@ -352,6 +352,20 @@
         "06"
       ],
       "palabras": 1361
+    },
+    {
+      "slug": "extractor-de-bano-donde-se-conecta-y-que-caudal-necesita",
+      "titulo": "Extractor de baño: dónde se conecta, en qué zona va y qué caudal necesita",
+      "descripcion": "El extractor puede ir en el circuito de iluminación, en zona 2 o 3 del baño, con la llave en zona 3. Cómo calcular el caudal.",
+      "imagen": "blog/img/extractor-de-bano-donde-se-conecta-y-que-caudal-necesita.png",
+      "creada": "2026-12-02T19:18:32-03:00",
+      "publicar": "2026-12-03T19:00:00-03:00",
+      "fichas": [
+        "08",
+        "21",
+        "37"
+      ],
+      "palabras": 1399
     }
   ]
 }

@@ -34,8 +34,8 @@ Ya publicadas a mano (no repetir): 4 protecciones de una vivienda · curvas B, C
 - [x] Motores en una instalación: sección del cable y protección de sobrecarga · fichas: 05, 25 → motores-en-una-instalacion-seccion-del-cable-y-proteccion-de-sobrecarga
 - [x] Poder de corte de una termomagnética: qué es y cómo se elige · fichas: 26 → poder-de-corte-de-una-termomagnetica-que-es-y-como-se-elige
 - [x] Tablero de bombas en edificios: alternancia, flotantes y puesta a tierra · fichas: 27 → tablero-de-bombas-en-edificios-alternancia-flotantes-y-puesta-a-tierra
-- [ ] Protocolo SRT 900/15: qué se mide y qué se entrega · fichas: 29
-- [ ] Extractor de baño: dónde se conecta y qué caudal necesita · fichas: 08, 21
+- [?] Protocolo SRT 900/15: qué se mide y qué se entrega · fichas: 29 · ficha 29 es SECUNDARIA y no tiene el texto oficial de la Res. SRT 900/2015 (vigencia, campos del formulario y firmas sin verificar)
+- [x] Extractor de baño: dónde se conecta y qué caudal necesita · fichas: 08, 21 → extractor-de-bano-donde-se-conecta-y-que-caudal-necesita
 
 - [ ] Zonas eléctricas en cocinas y lavaderos: dónde van los tomacorrientes cerca de la pileta · fichas: 37, 08
 - [ ] Termotanque eléctrico en el baño: zona permitida, conexión fija y diferencial · fichas: 37, 02
