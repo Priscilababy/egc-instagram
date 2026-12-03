@@ -65,7 +65,7 @@ La rutina toma el primer `[ ]` de la lista. Podés reordenar, agregar o borrar t
 - [x] AIRE · CONEXIÓN · Diámetros de cañería, largo máximo y desnivel de un split (ficha 17; confirmar en el manual del modelo)
 - [x] CONEXIÓN · Poder de corte de la termomagnética: qué significan Icn e Ics (ficha 26)
 - [x] CONEXIÓN · Motor: cable al 125 % y seccionador con candado para mantenimiento (ficha 25)
-- [ ] MAL/BIEN · Tablero lleno sin lugar libre vs. tablero con reserva del 20 % y circuitos señalizados (ficha 09)
+- [x] MAL/BIEN · Tablero lleno sin lugar libre vs. tablero con reserva del 20 % y circuitos señalizados (ficha 09)
 - [ ] CONEXIÓN · Grado de electrificación: cuántos circuitos mínimos lleva una vivienda (ficha 02, Tablas 770.7.I y 770.7.II)
 - [ ] AIRE · CONEXIÓN · Refrigerantes R-410A, R-32 y R-290: diferencias y cuidados de seguridad (ficha 19)
 - [ ] CONEXIÓN · Cable enterrado dentro del terreno: profundidad, protección y aviso (ficha 11, 770.10.4.2)
