@@ -1,0 +1,20 @@
+Si al tablero no le entra ni una térmica más, el problema empezó el día que lo elegiste.
+
+El tablero se elige por lo que tiene que alojar hoy más una reserva libre para lo que se agregue mañana: un aire, un termotanque, un circuito para el patio. Y cada circuito tiene que estar identificado, para que cualquiera sepa qué corta sin probar palanca por palanca.
+
+Cómo se arma:
+- Contá los módulos de 18 mm que ocupan todos los aparatos (en monofásico, diferencial y termomagnéticas bipolares: 2 módulos cada uno).
+- Sumale una reserva libre del 20 % de la capacidad y elegí el gabinete que cubra ese total.
+- Tapá los lugares vacíos con tapas ciegas: sin partes con tensión accesibles aun con la puerta abierta.
+- Poné un rótulo a cada circuito: luces, tomas, aire, cocina. Leyendas en español, legibles a 1 m.
+
+Lo que se olvida en obra:
+- Un solo cable por borne, salvo que el borne esté hecho para más. Cuando falta lugar, aparecen dos cables apretados en el mismo tornillo.
+- Barra o bornera de PE identificada, con bornes para todos los circuitos.
+- Espacio interior holgado para acomodar los cables sin forzarlos.
+
+Marco: reglamentación AEA 90364-7-770, cláusula 770.16.4 (edición 2017): reserva libre del 20 % en módulos de 18 mm. La edición 2026 pone todavía más precisión en la identificación de circuitos y en el espacio de reserva. Todos los circuitos con diferencial de 30 mA y masas a tierra.
+
+Guardalo para la próxima instalación. ¿Cuántos tableros encontrás sin un solo lugar libre y sin ningún nombre?
+
+#electricistas #instalacioneselectricas #AEA90364 #electricidad #oficioelectrico #tableroelectrico #tableros
