@@ -16,7 +16,7 @@ No prometer nada que la landing no diga. No usar la palabra AAIERIC.
 - [x] Cobros y saldos: anticipos, pagos parciales y lo que falta cobrar, a la vista
 - [x] Funciona sin conexión: en la obra sin señal, se sincroniza solo después
 - [x] Constancia de garantía por escrito: 6 meses, 1 año o 2 años por trabajo
-- [ ] "El presupuesto que tardás dos días en mandar, ya lo ganó otro"
+- [x] "El presupuesto que tardás dos días en mandar, ya lo ganó otro"
 - [ ] Ítems que se escapan y se comen la ganancia: visita, canalización a la vista, imprevistos
 - [ ] Qué incluye y qué no incluye el precio, escrito en el PDF: menos discusiones después
 - [ ] Clientes y obras: cada cliente con sus presupuestos, protocolos, obras y saldos
