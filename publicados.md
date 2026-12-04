@@ -86,3 +86,4 @@ La rutina lee esta lista para no repetir temas.
 - 2026-12-02 · Poder de corte de la termomagnética: Icn e Ics · CONEXIÓN · posts/2026-12-02-poder-de-corte.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=7078721473779157743
 - 2026-12-03 · Motor: cable al 125 % y seccionador con candado para mantenimiento · CONEXIÓN · posts/2026-12-03-motor-125-seccionador.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=-5626428021457204390
 - 2026-12-04 · Tablero lleno sin lugar libre vs. tablero con reserva del 20 % y circuitos señalizados · MAL/BIEN · posts/2026-12-04-tablero-reserva.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=-4259095793521176905
+- 2026-12-05 · NO PROGRAMADO · fin de semana
