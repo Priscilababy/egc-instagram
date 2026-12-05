@@ -248,3 +248,10 @@ La rutina toma el primer `[ ]` de la lista. Podés reordenar, agregar o borrar t
 - [ ] CONEXIÓN · Por qué una térmica lejos del tablero puede no disparar: la corriente de cortocircuito baja con el largo del cable (ficha 76)
 - [ ] CONEXIÓN · Resistividad del suelo según el terreno: arcilla 10 Ω·m, greda 20, arenisca 100, granito 1000 (Tabla 771-C.VIII, ficha 78)
 
+## Temas nuevos · diciembre 2026 · motores: factor de servicio y grado IP (ficha 82)
+- [ ] CONEXIÓN · Factor de servicio en la placa del motor: 2 HP × SF 1,15 = 2,30 HP de margen, no de uso diario (ficha 82)
+- [ ] MAL/BIEN · Motor trabajando siempre por encima de su potencia nominal "porque tiene SF" vs. elegir un motor de mayor potencia (ficha 82)
+- [ ] CONEXIÓN · Cómo se lee un IP: primera cifra polvo, segunda cifra agua; ejemplo IP55 (ficha 82)
+- [ ] CONEXIÓN · IP54, IP55 e IP65 en motores: qué cambia y dónde va cada uno (ficha 82)
+- [ ] MAL/BIEN · "Es IP65, aguanta todo" vs. el IP no cubre corrosión, químicos, condensación ni golpes (fichas 82 y 41)
+- [ ] CONEXIÓN · Motor de bomba en sala con lavado: potencia, SF, IP y materiales a revisar (fichas 82 y 27)

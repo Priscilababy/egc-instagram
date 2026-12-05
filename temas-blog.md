@@ -36,6 +36,8 @@ Ya publicadas a mano (no repetir): 4 protecciones de una vivienda · curvas B, C
 - [ ] Tablero de bombas en edificios: alternancia, flotantes y puesta a tierra · fichas: 27
 - [ ] Protocolo SRT 900/15: qué se mide y qué se entrega · fichas: 29
 - [ ] Extractor de baño: dónde se conecta y qué caudal necesita · fichas: 08, 21
+- [ ] Factor de servicio de un motor: qué es, cómo se calcula y por qué no es potencia extra · fichas: 82, 25
+- [ ] Grado de protección IP en motores: cómo leerlo y cuál elegir según el ambiente · fichas: 82, 41
 
 ## Aire acondicionado
 - [ ] Instalación de un split: distancias, ménsulas y desagote bien hechos · fichas: 16

@@ -296,6 +296,16 @@ Códigos usados en las fichas 14 a 22 entre paréntesis.
 - Método de pararrayos con coeficientes C2-C5 y eficiencia E: reemplazado por AEA 92305 / IEC 62305 (ficha 79).
 - Marcas y códigos de productos.
 
+## Lote 33 · nota técnica de un fabricante de motores (recibido el 2026-12-05)
+
+| Documento | Estado | Ficha | Notas |
+|---|---|---|---|
+| Motores DAFA, *¿Qué son el Factor de Servicio y el Grado de Protección IP? Cómo seleccionar un motor eléctrico según sus condiciones de trabajo*, nota técnica (motoresdafa.com.ar) | **SECUNDARIA de confianza** | 82 | Fabricante argentino de motores. Contenido revisado por profesionales. Cita IEC 60529 e IEC 60034-5. |
+
+**No usar de la nota:**
+- El nombre de la marca en posteos y notas.
+- El SF 1,15 como valor general: es un ejemplo. Vale el SF de la placa.
+
 ## Normas citadas que **no** están en esta biblioteca
 
 Si un tema depende de ellas, verificar en fuente oficial antes de afirmar:
@@ -306,6 +316,6 @@ Si un tema depende de ellas, verificar en fuente oficial antes de afirmar:
 - IRAM 2071 (tomacorrientes 2P+T: posición de los bornes). La ficha (macho) sí está: IRAM 2073 en la ficha 73.
 - IEC 61008 / 61009 (diferenciales), IEC 60898-1 (termomagnéticas).
 - AEA 90364-3 (influencias externas, AQ), 90364-4-43 (sobrecorrientes), 90364-4-44 (sobretensiones, 442 y 443), 90364-5 (sección 558 motores, 552), 90364-8 (eficiencia energética), 90364-7-790 (estaciones de servicio). Citadas en el Lote 3.
-- IEC 61643-11 (DPS), IEC 60038 (tensiones normalizadas), IEC 60721 (condiciones ambientales), IEC 60034-1 (motores).
+- IEC 61643-11 (DPS), IEC 60038 (tensiones normalizadas), IEC 60721 (condiciones ambientales), IEC 60034-1 (motores), IEC 60034-5 (IP de máquinas rotativas), IEC 60529 (grados IP; resumen en la ficha 82).
 - IRAM 2379 (esquemas de conexión a tierra): **ya incorporada** en la ficha 72 (Lote 31). IRAM 2281-1, 2281-2 y 2281-3 (puesta a tierra), IRAM-NM 60884-1 (fichas y tomacorrientes, requisitos generales), IRAM 2004 (conductores de cobre desnudo).
 - Resolución SRT 900/2015 (texto completo), Ley 19.587 y Decreto 351/79.

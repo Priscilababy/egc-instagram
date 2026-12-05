@@ -95,6 +95,7 @@ Las armó Claude leyendo los documentos que juntó Fran. Los documentos original
 | [79-pararrayos-necesidad-y-nivel-de-proteccion.md](79-pararrayos-necesidad-y-nivel-de-proteccion.md) | Pararrayos: Nd, área equivalente, Nc, coeficientes, eficiencia y niveles. Método viejo: solo para explicar |
 | [80-canalizaciones-bandejas-y-tableros.md](80-canalizaciones-bandejas-y-tableros.md) | Montaje: 3 curvas, cajas cada 12/15 m, radios de curvatura, bandejas (fórmula de sección), canales en piso, carteles y reserva del 20 % en tableros |
 | [81-correccion-factor-de-potencia-procedimiento.md](81-correccion-factor-de-potencia-procedimiento.md) | Factor de potencia: medición 7 días, kVAr = kW·(tan φ1 − tan φ2), Gh/Sn, regulador y fórmula C/K |
+| [82-motores-factor-de-servicio-y-grado-ip.md](82-motores-factor-de-servicio-y-grado-ip.md) | Motores: factor de servicio (P × SF, margen de diseño, no potencia extra), grado IP (tablas de las dos cifras, IP54/55/65, qué no garantiza), lista para elegir un motor |
 
 ## Avisos sobre temas de `temas.md`
 
@@ -152,3 +153,4 @@ Las fichas 23 a 30 salen de **artículos de revista** (fuente SECUNDARIA). Si ch
 - **Verificaciones y mediciones (ficha 70):** la AEA 90364-6 (2025) ya está en la biblioteca. Aislación de 220 V: ensayo a 500 V CC y **≥ 1 MΩ** (la ficha 12, 770 ed. 2017, dice 0,5 MΩ: si se cita, aclarar la edición). Frecuencias: decir "plazo máximo". En TT el tiempo de corte del diferencial se **recomienda** medir; en TN **se debe**. El botón de prueba no reemplaza la medición con instrumento.
 - **Esquemas de tierra (ficha 72):** la IRAM 2379 solo clasifica TN, TT e IT. En vivienda manda la AEA 770: **TT**. No unir neutro y PE en el tablero de la casa.
 - **Cálculo y proyecto (fichas 74 a 81):** las tablas son de la 771 (2006). En vivienda mandan las fichas 01 a 12 y 49 a 52. Leer los avisos de cada ficha antes de usar un valor.
+- **Motores, SF e IP (ficha 82):** fuente de un fabricante. No nombrar la marca. Sin SF en placa, tomar SF = 1. El SF no cambia el cable al 125 % ni la protección de sobrecarga dedicada (fichas 05 y 25). En vivienda, el IP exigido sale de las fichas 08 y 37.
