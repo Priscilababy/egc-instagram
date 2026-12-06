@@ -38,7 +38,7 @@ Ya publicadas a mano (no repetir): 4 protecciones de una vivienda · curvas B, C
 - [x] Extractor de baño: dónde se conecta y qué caudal necesita · fichas: 08, 21 → extractor-de-bano-donde-se-conecta-y-que-caudal-necesita
 
 - [x] Zonas eléctricas en cocinas y lavaderos: dónde van los tomacorrientes cerca de la pileta · fichas: 37, 08 → zonas-electricas-en-cocinas-y-lavaderos-tomas-cerca-de-la-pileta
-- [ ] Termotanque eléctrico en el baño: zona permitida, conexión fija y diferencial · fichas: 37, 02
+- [x] Termotanque eléctrico en el baño: zona permitida, conexión fija y diferencial · fichas: 37, 02 → termotanque-electrico-en-el-bano-zona-conexion-fija-y-diferencial
 - [ ] Conexión equipotencial en el baño: qué se une y con qué cable · fichas: 37, 06
 - [ ] Iluminación en baños y duchas: muy baja tensión, Clase II y grado IP por zona · fichas: 37, 10
 

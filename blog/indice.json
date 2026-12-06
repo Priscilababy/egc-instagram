@@ -380,6 +380,20 @@
         "50"
       ],
       "palabras": 1392
+    },
+    {
+      "slug": "termotanque-electrico-en-el-bano-zona-conexion-fija-y-diferencial",
+      "titulo": "Termotanque eléctrico en el baño: en qué zona va, conexión fija y diferencial",
+      "descripcion": "Según la AEA 90364-7-701 el termotanque va en zona 2 o 3, con conexión fija sin ficha ni toma, IP según la zona y diferencial de 30 mA.",
+      "imagen": "blog/img/termotanque-electrico-en-el-bano-zona-conexion-fija-y-diferencial.png",
+      "creada": "2026-12-06T19:17:41-03:00",
+      "publicar": "2026-12-07T19:00:00-03:00",
+      "fichas": [
+        "37",
+        "02",
+        "52"
+      ],
+      "palabras": 1392
     }
   ]
 }
