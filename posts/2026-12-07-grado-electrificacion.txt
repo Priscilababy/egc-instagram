@@ -1,0 +1,23 @@
+Una casa de 120 m² cubiertos no puede tener un solo circuito de luz y uno de tomas "porque alcanza". ¿Sabés cuántos pide la norma?
+
+El grado de electrificación define cuántos circuitos y cuántas bocas mínimas lleva una vivienda. Se calcula al principio del proyecto, antes de armar el tablero y el presupuesto.
+
+Cómo se calcula:
+- Superficie = cubierta + 50 % de la semicubierta.
+- Mínimo, hasta 60 m²: 2 circuitos (1 IUG + 1 TUG).
+- Medio, más de 60 hasta 130 m²: 3 circuitos (2 IUG + 1 TUG, o 1 IUG + 2 TUG).
+- Elevado, más de 130 hasta 200 m²: 5 circuitos (2 IUG + 3 TUG, o 3 IUG + 2 TUG).
+- Superior, más de 200 m²: 6 circuitos (los del elevado + 1 de libre elección).
+IUG = iluminación de uso general. TUG = tomacorrientes de uso general.
+
+Detalles que se olvidan en obra:
+- Son mínimos. Si las cargas reales piden más circuitos, se agregan. Nunca menos.
+- Si la vivienda tiene menos de 130 m² pero un dormitorio de más de 36 m², los puntos mínimos (bocas) se toman del grado elevado.
+- Los mínimos del grado son circuitos de uso general (IUG y TUG). Las cargas que necesitan circuito propio, como un aire acondicionado según su corriente, se resuelven aparte.
+- La edición 2026 de la AEA 90364-7-770 mantiene sin cambios el grado de electrificación, el número mínimo de circuitos y los puntos mínimos.
+
+Marco: reglamentación AEA 90364-7-770 (Tablas 770.7.I y 770.7.II). Cada circuito con su termomagnética bipolar y diferencial de 30 mA en todos los circuitos terminales.
+
+Guardalo para la próxima instalación. ¿Calculás el grado de electrificación antes de presupuestar o lo resolvés en obra?
+
+#electricistas #instalacioneselectricas #AEA90364 #electricidad #oficioelectrico #proyectoelectrico #tableroelectrico
