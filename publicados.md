@@ -88,3 +88,4 @@ La rutina lee esta lista para no repetir temas.
 - 2026-12-04 · Tablero lleno sin lugar libre vs. tablero con reserva del 20 % y circuitos señalizados · MAL/BIEN · posts/2026-12-04-tablero-reserva.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=-4259095793521176905
 - 2026-12-05 · NO PROGRAMADO · fin de semana
 - 2026-12-06 · NO PROGRAMADO · fin de semana
+- 2026-12-07 · Grado de electrificación: circuitos mínimos de una vivienda · CONEXIÓN · posts/2026-12-07-grado-electrificacion.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=-7836118548442365705
