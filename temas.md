@@ -67,7 +67,7 @@ La rutina toma el primer `[ ]` de la lista. Podés reordenar, agregar o borrar t
 - [x] CONEXIÓN · Motor: cable al 125 % y seccionador con candado para mantenimiento (ficha 25)
 - [x] MAL/BIEN · Tablero lleno sin lugar libre vs. tablero con reserva del 20 % y circuitos señalizados (ficha 09)
 - [x] CONEXIÓN · Grado de electrificación: cuántos circuitos mínimos lleva una vivienda (ficha 02, Tablas 770.7.I y 770.7.II)
-- [ ] AIRE · CONEXIÓN · Refrigerantes R-410A, R-32 y R-290: diferencias y cuidados de seguridad (ficha 19)
+- [x] AIRE · CONEXIÓN · Refrigerantes R-410A, R-32 y R-290: diferencias y cuidados de seguridad (ficha 19)
 - [ ] CONEXIÓN · Cable enterrado dentro del terreno: profundidad, protección y aviso (ficha 11, 770.10.4.2)
 - [ ] MAL/BIEN · Diferencial sin protección contra sobrecorriente vs. diferencial protegido (ficha 05, 770.15.2.2.5)
 - [ ] CONEXIÓN · Doble aislación (clase II): qué significa el símbolo del doble cuadrado y cuándo no lleva PE (ficha 05, 770.14.3.1)
