@@ -1,0 +1,27 @@
+R-410A, R-32 y R-290 no son lo mismo: cambia cuánto se inflaman y cómo se trabaja con cada uno.
+
+Antes de conectar el manifold, tenés que saber qué gas tiene el equipo. La clase de seguridad te dice el riesgo: la letra es la toxicidad (A = baja) y el número, la inflamabilidad.
+
+Cómo se diferencian:
+- R-410A: HFC (mezcla de R-32 y R-125). Clase A1, no inflamable. PCG aproximado 2.088.
+- R-32: HFC. Clase A2L, ligeramente inflamable. PCG 675, cerca de un tercio del R-410A.
+- R-290 (propano): HC. Clase A3, muy inflamable. PCG 3.
+(PCG: potencial de calentamiento global, el efecto invernadero del gas.)
+
+Cuidados con R-32 y R-290:
+- Sin fuentes de ignición cerca y con buena ventilación.
+- Detector, bomba de vacío y recuperadora aptos para gases inflamables.
+- Equipo puesto a tierra antes de cargar.
+
+Detalles que se olvidan en obra:
+- Identificá el gas por la placa del equipo, no por el color del cilindro.
+- No son intercambiables: no se mezclan gases ni aceites. Los HFC usan aceite sintético (POE o PAG) y el POE absorbe humedad muy rápido: no dejes el circuito ni los envases abiertos.
+- Manifold y mangueras específicos para cada refrigerante.
+- Cilindros verticales y atados, lejos del calor; nunca los calientes con llama. Anteojos y guantes: el líquido quema por congelación.
+- No se ventea: el gas se recupera con equipo y cilindro de recuperación.
+
+Marco: manual de instalación del fabricante y buenas prácticas del oficio.
+
+Guardalo para la próxima instalación. ¿Con qué gas te toca trabajar más seguido?
+
+#aireacondicionado #refrigeracion #instaladores #split #electricistas #refrigerantes #R32
