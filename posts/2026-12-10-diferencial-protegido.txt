@@ -1,0 +1,20 @@
+El diferencial no se protege solo contra sobrecargas. Si nadie lo cuida, puede trabajar por encima de su corriente nominal sin que salte nada.
+
+El diferencial detecta fugas a tierra, no sobrecargas. Su corriente nominal (25 A, 40 A, 63 A) es lo que aguanta en forma permanente. Si por él pasa más, se calienta y nadie lo corta.
+
+Cómo se verifica (sobrecarga):
+- La corriente nominal del diferencial tiene que ser igual o mayor que la de la termomagnética que tiene en serie aguas arriba,
+- o igual o mayor que la suma de las termomagnéticas que tiene aguas abajo.
+- Ejemplo: abajo hay una de 16 A y una de 20 A (suman 36 A) y arriba la cabecera es de 40 A. Un diferencial de 25 A no cumple ninguna de las dos condiciones: con los dos circuitos cargados pasan 36 A y no salta ninguna protección. Un diferencial de 40 A cumple.
+
+Detalles que se olvidan en obra:
+- Cortocircuito: el diferencial tiene poder de corte bajo. Hay que verificar que soporte el cortocircuito del lugar; si no, se protege con un dispositivo aguas arriba, según indique su fabricante.
+- Si agregás un circuito abajo de un diferencial existente, volvé a sumar las termomagnéticas.
+- Si cambiás el diferencial por otro de distinta marca o características, se vuelve a verificar.
+- En monofásico, diferencial y termomagnéticas bipolares, con el neutro pasando por los dos.
+
+Marco: reglamentación AEA 90364 (AEA 90364-7-770, 770.15.2.2.5, edición 2017). Diferencial de 30 mA en todos los circuitos terminales; en obra nueva, tipo A (el AC no es apto desde la edición 2026). Todas las masas a tierra.
+
+Guardalo para la próxima instalación. ¿Revisás la corriente nominal del diferencial cuando agregás un circuito?
+
+#electricistas #instalacioneselectricas #AEA90364 #electricidad #oficioelectrico #diferencial #tablero #termomagnetica
