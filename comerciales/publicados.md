@@ -12,3 +12,4 @@
 - 2026-11-28 10:39 · ERROR · `2026-11-28-1000-com-aceptacion-online` · 400: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","fbtrace_id":"AsI2T0yUm1MxfmwsSBa91l_"}}
 - 2026-12-04 05:55 · ERROR · `2026-12-03-1900-com-sin-conexion` · 400: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","fbtrace_id":"A3A-7LFgPjTu59H1vxBaTS5"}}
 - 2026-12-05 14:51 · ERROR · `2026-12-05-1000-com-garantia` · 400: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","fbtrace_id":"AUXrXg5V7D8Wc3LbwJhb8cr"}}
+- 2026-12-08 23:08 · ERROR · `2026-12-08-1900-com-presupuesto-rapido` · 400: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","fbtrace_id":"ALiWk97aVYeIOjCKOl4rIVY"}}
