@@ -1,0 +1,20 @@
+Ese doble cuadrado en la chapa del aparato no es decoración: te dice que no lleva cable a tierra.
+
+Es el símbolo de clase II (doble aislación). El aparato no se protege con el PE sino con una aislación doble o reforzada entre las partes con tensión y lo que se puede tocar. Pasa en muchas herramientas portátiles y en algunas luminarias.
+
+Cómo se conecta:
+- Clase I (sin doble cuadrado, con borne de tierra): fase, neutro y PE. La masa metálica del aparato va al conductor de protección.
+- Clase II (doble cuadrado): solo fase y neutro. El aparato no tiene borne de tierra y sus partes metálicas no se conectan al PE.
+- En los dos casos la toma es la misma: el PE de la instalación llega igual a esa caja.
+
+Detalles que se olvidan en obra:
+- Que un aparato sea clase II no habilita a dejar la boca sin PE. El PE recorre todas las cajas y bocas, porque mañana ahí se puede enchufar un clase I.
+- El diferencial de 30 mA sigue siendo obligatorio en todos los circuitos terminales.
+- Si ves el doble cuadrado y además un borne de tierra en el aparato, no supongas nada: revisá el manual y la chapa del modelo.
+- La misma idea aparece en la instalación: los cables con envoltura de tensión nominal al menos el doble de la tensión a tierra, y los unipolares dentro de caños o cablecanales aislantes, se consideran clase II (AEA 90364-7-770, 770.14.3.1).
+
+Marco: reglamentación AEA 90364, conductor de protección en todas las bocas y diferencial de 30 mA en cada circuito terminal. Símbolo de clase II según IEC 60417.
+
+Guardalo para la próxima instalación. ¿Revisás la chapa del aparato antes de conectarlo?
+
+#electricistas #instalacioneselectricas #AEA90364 #electricidad #oficioelectrico #dobleaislacion #seguridadelectrica
