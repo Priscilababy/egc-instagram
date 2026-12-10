@@ -408,6 +408,19 @@
         "06"
       ],
       "palabras": 1327
+    },
+    {
+      "slug": "iluminacion-en-banos-y-duchas-mbts-clase-ii-y-grado-ip-por-zona",
+      "titulo": "Iluminación en baños y duchas: MBTS, Clase II y grado IP por zona",
+      "descripcion": "Qué luminaria va en cada zona del baño según la AEA 90364-7-701: MBTS en zona 1, Clase II e IPX4 en zona 2, y dónde van llaves y transformador.",
+      "imagen": "blog/img/iluminacion-en-banos-y-duchas-mbts-clase-ii-y-grado-ip-por-zona.png",
+      "creada": "2026-12-10T19:17:37-03:00",
+      "publicar": "2026-12-11T19:00:00-03:00",
+      "fichas": [
+        "37",
+        "10"
+      ],
+      "palabras": 1393
     }
   ]
 }

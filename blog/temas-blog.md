@@ -40,7 +40,7 @@ Ya publicadas a mano (no repetir): 4 protecciones de una vivienda · curvas B, C
 - [x] Zonas eléctricas en cocinas y lavaderos: dónde van los tomacorrientes cerca de la pileta · fichas: 37, 08 → zonas-electricas-en-cocinas-y-lavaderos-tomas-cerca-de-la-pileta
 - [x] Termotanque eléctrico en el baño: zona permitida, conexión fija y diferencial · fichas: 37, 02 → termotanque-electrico-en-el-bano-zona-conexion-fija-y-diferencial
 - [x] Conexión equipotencial en el baño: qué se une y con qué cable · fichas: 37, 06 → conexion-equipotencial-en-el-bano-que-se-une-y-con-que-cable
-- [ ] Iluminación en baños y duchas: muy baja tensión, Clase II y grado IP por zona · fichas: 37, 10
+- [x] Iluminación en baños y duchas: muy baja tensión, Clase II y grado IP por zona · fichas: 37, 10 → iluminacion-en-banos-y-duchas-mbts-clase-ii-y-grado-ip-por-zona
 
 - [ ] Símbolos eléctricos IRAM para esquemas y unifilares: cómo se leen · fichas: 38
 
