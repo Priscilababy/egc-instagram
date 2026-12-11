@@ -93,3 +93,4 @@ La rutina lee esta lista para no repetir temas.
 - 2026-12-09 · Cable enterrado dentro del terreno: profundidad, protección y aviso · CONEXIÓN · posts/2026-12-09-cable-enterrado.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=-3907929105264062883
 - 2026-12-10 · Diferencial sin protección contra sobrecorriente vs. diferencial protegido · MAL/BIEN · posts/2026-12-10-diferencial-protegido.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=-1696243328199864776
 - 2026-12-11 · Doble aislación (clase II): símbolo del doble cuadrado y cuándo no lleva PE · CONEXIÓN · posts/2026-12-11-doble-aislacion.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=-5100739098481178147
+- 2026-12-12 · NO PROGRAMADO · fin de semana
