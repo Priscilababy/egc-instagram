@@ -42,7 +42,7 @@ Ya publicadas a mano (no repetir): 4 protecciones de una vivienda · curvas B, C
 - [x] Conexión equipotencial en el baño: qué se une y con qué cable · fichas: 37, 06 → conexion-equipotencial-en-el-bano-que-se-une-y-con-que-cable
 - [x] Iluminación en baños y duchas: muy baja tensión, Clase II y grado IP por zona · fichas: 37, 10 → iluminacion-en-banos-y-duchas-mbts-clase-ii-y-grado-ip-por-zona
 
-- [ ] Símbolos eléctricos IRAM para esquemas y unifilares: cómo se leen · fichas: 38
+- [x] Símbolos eléctricos IRAM para esquemas y unifilares: cómo se leen · fichas: 38 → simbolos-electricos-iram-para-esquemas-y-unifilares-como-se-leen
 
 - [ ] Qué le pasa al cuerpo con una descarga eléctrica: umbrales, fibrilación y por qué el diferencial salva vidas · fichas: 40, 05
 - [ ] Cómo calcular caños, cables y cajas a partir del plano de la casa · fichas: 39, 07

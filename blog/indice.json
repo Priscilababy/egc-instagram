@@ -421,6 +421,18 @@
         "10"
       ],
       "palabras": 1393
+    },
+    {
+      "slug": "simbolos-electricos-iram-para-esquemas-y-unifilares-como-se-leen",
+      "titulo": "Símbolos eléctricos IRAM para esquemas y unifilares: cómo se leen",
+      "descripcion": "Cruz, raya y semicírculo: cómo leer contactos, seccionadores, contactores, pulsadores y fusibles en un unifilar según la IRAM 2010 Parte III.",
+      "imagen": "blog/img/simbolos-electricos-iram-para-esquemas-y-unifilares-como-se-leen.png",
+      "creada": "2026-12-12T19:15:29-03:00",
+      "publicar": "2026-12-13T19:00:00-03:00",
+      "fichas": [
+        "38"
+      ],
+      "palabras": 1273
     }
   ]
 }
