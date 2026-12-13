@@ -71,7 +71,7 @@ La rutina toma el primer `[ ]` de la lista. Podés reordenar, agregar o borrar t
 - [x] CONEXIÓN · Cable enterrado dentro del terreno: profundidad, protección y aviso (ficha 11, 770.10.4.2)
 - [x] MAL/BIEN · Diferencial sin protección contra sobrecorriente vs. diferencial protegido (ficha 05, 770.15.2.2.5)
 - [x] CONEXIÓN · Doble aislación (clase II): qué significa el símbolo del doble cuadrado y cuándo no lleva PE (ficha 05, 770.14.3.1)
-- [ ] CONEXIÓN · Masa y masa extraña: cuál es cuál y cómo se conecta cada una (fichas 01 y 06)
+- [x] CONEXIÓN · Masa y masa extraña: cuál es cuál y cómo se conecta cada una (fichas 01 y 06)
 - [ ] AIRE · MAL/BIEN · Filtro sucio vs. filtro limpio: qué le pasa al equipo (ficha 20)
 - [ ] CONEXIÓN · Caños embutidos: curvas y cajas de paso (ficha 07, 770.10.3.3 y 770.10.3.6.2)
 - [ ] CONEXIÓN · Tomacorriente en exterior: grado IP y ubicación (fichas 07 y 08)

@@ -95,3 +95,4 @@ La rutina lee esta lista para no repetir temas.
 - 2026-12-11 · Doble aislación (clase II): símbolo del doble cuadrado y cuándo no lleva PE · CONEXIÓN · posts/2026-12-11-doble-aislacion.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=-5100739098481178147
 - 2026-12-12 · NO PROGRAMADO · fin de semana
 - 2026-12-13 · NO PROGRAMADO · fin de semana
+- 2026-12-14 · Masa y masa extraña: cuál es cuál y cómo se conecta cada una · CONEXIÓN · posts/2026-12-14-masa-y-masa-extrana.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=-7118377430535222817
