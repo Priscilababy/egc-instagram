@@ -1,0 +1,22 @@
+Masa y masa extraña no son lo mismo, y no se conectan igual.
+
+Las dos son partes metálicas que se pueden tocar. La diferencia es de dónde viene el peligro, y eso define cómo se ponen a tierra.
+
+Cuál es cuál:
+- Masa: parte conductora de un equipo eléctrico que se puede tocar. Normalmente está sin tensión, pero puede quedar con tensión por una falla. Ejemplos: la carcasa de un termotanque eléctrico, un gabinete metálico, cajas y caños metálicos de la instalación, aunque estén embutidos.
+- Masa extraña: elemento conductor que no es de la instalación eléctrica pero puede traer un potencial. Ejemplos: cañerías metálicas de agua o gas, hierros de la estructura.
+
+Cómo se conecta:
+- La masa va al conductor de protección (PE) por una derivación verde-amarillo de 2,5 mm² como mínimo, al borne de tierra del equipo, sin cortar el PE.
+- En baños con bañera o ducha, la masa extraña se une al PE con una conexión equipotencial suplementaria: cobre aislado de 2,5 mm² como mínimo (o fleje de acero galvanizado de 20 mm² y 1 mm de espesor). Se unen cañerías metálicas de agua y desagüe, partes metálicas de calefacción y aire acondicionado y estructura metálica accesible.
+
+Detalles que se olvidan en obra:
+- Las masas nunca en serie ("guirnalda"): cada una con su derivación del PE.
+- La cañería de gas se une solo con consentimiento del propietario o usuario.
+- Un caño de agua no es un conductor de protección: el PE es un cable de cobre aislado verde-amarillo que recorre toda la instalación, cajas y bocas incluidas.
+
+Marco: reglamentación AEA 90364 y AEA 90364-7-701, 701.413.1.6 (conexión equipotencial suplementaria). Todas las masas al PE y diferencial de 30 mA en todos los circuitos terminales.
+
+Guardalo para la próxima instalación. ¿En los baños que hacés dejás la unión equipotencial de las cañerías metálicas?
+
+#electricistas #instalacioneselectricas #AEA90364 #electricidad #oficioelectrico #puestaatierra #equipotencial #seguridadelectrica
