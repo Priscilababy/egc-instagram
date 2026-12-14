@@ -96,3 +96,4 @@ La rutina lee esta lista para no repetir temas.
 - 2026-12-12 · NO PROGRAMADO · fin de semana
 - 2026-12-13 · NO PROGRAMADO · fin de semana
 - 2026-12-14 · Masa y masa extraña: cuál es cuál y cómo se conecta cada una · CONEXIÓN · posts/2026-12-14-masa-y-masa-extrana.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=-7118377430535222817
+- 2026-12-15 · Filtro sucio vs. filtro limpio: qué le pasa al equipo · MAL/BIEN (AIRE) · posts/2026-12-15-filtro-split.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=-3918212852325068811
