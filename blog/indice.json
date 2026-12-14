@@ -433,6 +433,20 @@
         "38"
       ],
       "palabras": 1273
+    },
+    {
+      "slug": "que-le-pasa-al-cuerpo-con-una-descarga-electrica-y-el-diferencial",
+      "titulo": "Qué le pasa al cuerpo con una descarga eléctrica y por qué el diferencial salva vidas",
+      "descripcion": "Umbrales de corriente, fibrilación, contacto directo e indirecto y por qué el diferencial de 30 mA corta a tiempo.",
+      "imagen": "blog/img/que-le-pasa-al-cuerpo-con-una-descarga-electrica-y-el-diferencial.png",
+      "creada": "2026-12-14T19:17:58-03:00",
+      "publicar": "2026-12-15T19:00:00-03:00",
+      "fichas": [
+        "40",
+        "05",
+        "49"
+      ],
+      "palabras": 1391
     }
   ]
 }
