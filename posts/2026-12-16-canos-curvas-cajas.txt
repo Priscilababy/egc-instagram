@@ -13,7 +13,7 @@ Detalles que se olvidan en obra:
 - Con caño corrugado, las curvas no pueden achicar la sección, y el caño va sujeto cada 1 m como máximo (en losa, atado a la armadura).
 - Si el caño es corrugado por dentro, se elige la medida inmediata superior a la que da la tabla.
 - Primero se termina la cañería y la obra húmeda; recién después se pasan los cables, dejando al menos 10 cm de cable en cada caja.
-- Edición 2026 de la AEA 770: en mampostería, caño semipesado o pesado (códigos 33 o 44 grabados en el caño). El corrugado liviano (23) queda para construcción en seco.
+- Edición 2026 de la AEA 770: en mampostería, caño semipesado o pesado, con código 33 o 44 en adelante grabado en el caño, según la obra. El corrugado liviano (23) queda para construcción en seco.
 
 Marco: reglamentación AEA 90364 (AEA 90364-7-770). Todos los circuitos terminales con diferencial de 30 mA y todas las masas a tierra.
 
