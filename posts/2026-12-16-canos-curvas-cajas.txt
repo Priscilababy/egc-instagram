@@ -1,0 +1,22 @@
+Si el cable no pasa, el problema casi nunca es el cable: es el caño.
+
+Cuando la cañería embutida tiene demasiadas curvas o un tramo demasiado largo, el cable se traba, se pela la aislación al tirar y después nadie puede cambiarlo sin romper la pared. La reglamentación pone dos límites simples para evitarlo.
+
+Cómo se arma:
+- Recorridos ortogonales: tramos verticales y horizontales, paralelos a las aristas de la pared. Nada de caños en diagonal ni "todo curvas".
+- Máximo 3 curvas entre dos bocas, cajas o gabinetes. Si necesitás una cuarta, poné una caja en el medio.
+- En tramos rectos sin derivación, una caja de paso cada 15 m como máximo.
+- La caja de paso queda siempre accesible: nada de taparla con revoque o cerámica.
+- Todo caño termina en una boca, caja o gabinete. Los empalmes y derivaciones van en las cajas, nunca dentro del caño.
+
+Detalles que se olvidan en obra:
+- Con caño corrugado, las curvas no pueden achicar la sección, y el caño va sujeto cada 1 m como máximo (en losa, atado a la armadura).
+- Si el caño es corrugado por dentro, se elige la medida inmediata superior a la que da la tabla.
+- Primero se termina la cañería y la obra húmeda; recién después se pasan los cables, dejando al menos 10 cm de cable en cada caja.
+- Edición 2026 de la AEA 770: en mampostería, caño semipesado o pesado (códigos 33 o 44 grabados en el caño). El corrugado liviano (23) queda para construcción en seco.
+
+Marco: reglamentación AEA 90364 (AEA 90364-7-770). Todos los circuitos terminales con diferencial de 30 mA y todas las masas a tierra.
+
+Guardalo para la próxima instalación. ¿Cuántas curvas tenía el peor caño que te tocó cablear?
+
+#electricistas #instalacioneselectricas #AEA90364 #electricidad #oficioelectrico #canerias #obranueva
