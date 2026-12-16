@@ -11,7 +11,7 @@ Cómo se conecta:
 
 Detalles que se olvidan en obra:
 - Caños, cajas y bocas a la intemperie: de material sintético o resistente a la corrosión. Una caja de acero solo esmaltada no sirve; galvanizada o cincada en caliente, sí.
-- No pongas la toma en una superficie horizontal con los agujeros para arriba: ahí se junta agua y suciedad.
+- Se recomienda no poner la toma en una superficie horizontal con los agujeros para arriba: ahí se acumula material conductor.
 - Hasta 0,90 m del piso, la toma va con pantalla que impide meter objetos.
 - El grado IP se mira en el conjunto caja + toma + tapa, no en una sola pieza.
 

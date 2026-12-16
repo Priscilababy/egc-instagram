@@ -74,7 +74,7 @@ La rutina toma el primer `[ ]` de la lista. Podés reordenar, agregar o borrar t
 - [x] CONEXIÓN · Masa y masa extraña: cuál es cuál y cómo se conecta cada una (fichas 01 y 06)
 - [x] AIRE · MAL/BIEN · Filtro sucio vs. filtro limpio: qué le pasa al equipo (ficha 20)
 - [x] CONEXIÓN · Caños embutidos: curvas y cajas de paso (ficha 07, 770.10.3.3 y 770.10.3.6.2)
-- [ ] CONEXIÓN · Tomacorriente en exterior: grado IP y ubicación (fichas 07 y 08)
+- [x] CONEXIÓN · Tomacorriente en exterior: grado IP y ubicación (fichas 07 y 08)
 - [ ] CONEXIÓN · Demanda máxima simultánea de una vivienda: cómo se calcula (ficha 02, Tablas 770.8.I y 770.8.II)
 - [ ] CONEXIÓN · Factor de potencia explicado simple (ficha 28; solo conceptos)
 - [ ] CONEXIÓN · Tablero seccional: qué lleva en la cabecera (ficha 05, 770.16.5.4)

@@ -98,3 +98,4 @@ La rutina lee esta lista para no repetir temas.
 - 2026-12-14 · Masa y masa extraña: cuál es cuál y cómo se conecta cada una · CONEXIÓN · posts/2026-12-14-masa-y-masa-extrana.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=-7118377430535222817
 - 2026-12-15 · Filtro sucio vs. filtro limpio: qué le pasa al equipo · MAL/BIEN (AIRE) · posts/2026-12-15-filtro-split.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=-3918212852325068811
 - 2026-12-16 · Caños embutidos: curvas y cajas de paso · CONEXIÓN · posts/2026-12-16-canos-curvas-cajas.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=-4718241371752217550
+- 2026-12-17 · Tomacorriente en exterior: grado IP y ubicación · CONEXIÓN · posts/2026-12-17-toma-exterior.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=-4908857333066020090
