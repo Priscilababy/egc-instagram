@@ -1,0 +1,22 @@
+Una toma común de interior atornillada en la pared del patio no está preparada para el agua.
+
+Afuera, la caja con la toma tiene que tener un grado de protección IP mínimo según cuánta agua le puede llegar. El IP tiene dos cifras: la primera indica la protección contra sólidos y la segunda contra el agua.
+
+Cómo se conecta:
+- Desde el tablero, con diferencial de 30 mA y termomagnética bipolar.
+- Fase (castaño), neutro (celeste) y conductor de protección (verde-amarillo) llegan a la toma. El PE va siempre a su borne.
+- Toma 2P+T según IRAM 2071, dentro de una caja con tapa.
+- A la intemperie, sin chorros de agua: caja con la toma IP44 como mínimo (4 en agua = salpicaduras desde cualquier dirección).
+- Si le pueden llegar chorros de agua: IP55 como mínimo (5 en agua = chorros desde cualquier dirección).
+
+Detalles que se olvidan en obra:
+- Caños, cajas y bocas a la intemperie: de material sintético o resistente a la corrosión. Una caja de acero solo esmaltada no sirve; galvanizada o cincada en caliente, sí.
+- No pongas la toma en una superficie horizontal con los agujeros para arriba: ahí se junta agua y suciedad.
+- Hasta 0,90 m del piso, la toma va con pantalla que impide meter objetos.
+- El grado IP se mira en el conjunto caja + toma + tapa, no en una sola pieza.
+
+Marco: reglamentación AEA 90364-7-770. Diferencial de 30 mA en todos los circuitos terminales y todas las masas a tierra.
+
+Guardalo para la próxima instalación. ¿Qué es lo que más encontrás roto en las tomas de patio?
+
+#electricistas #instalacioneselectricas #AEA90364 #electricidad #oficioelectrico #gradoIP #tomacorriente #intemperie
