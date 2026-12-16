@@ -45,7 +45,7 @@ Ya publicadas a mano (no repetir): 4 protecciones de una vivienda · curvas B, C
 - [x] Símbolos eléctricos IRAM para esquemas y unifilares: cómo se leen · fichas: 38 → simbolos-electricos-iram-para-esquemas-y-unifilares-como-se-leen
 
 - [x] Qué le pasa al cuerpo con una descarga eléctrica: umbrales, fibrilación y por qué el diferencial salva vidas · fichas: 40, 05 → que-le-pasa-al-cuerpo-con-una-descarga-electrica-y-el-diferencial
-- [ ] Cómo calcular caños, cables y cajas a partir del plano de la casa · fichas: 39, 07
+- [x] Cómo calcular caños, cables y cajas a partir del plano de la casa · fichas: 39, 07 → como-calcular-canos-cables-y-cajas-a-partir-del-plano-de-la-casa
 - [ ] Cómo armar el croquis de una instalación eléctrica · fichas: 39
 - [ ] Qué incluir en un presupuesto eléctrico para no perder plata · fichas: 42
 - [ ] Puesta en servicio de una instalación: pruebas antes de entregar la obra · fichas: 42, 12

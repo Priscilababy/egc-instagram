@@ -447,6 +447,23 @@
         "49"
       ],
       "palabras": 1391
+    },
+    {
+      "slug": "como-calcular-canos-cables-y-cajas-a-partir-del-plano-de-la-casa",
+      "titulo": "Cómo calcular caños, cables y cajas a partir del plano de la casa",
+      "descripcion": "Método paso a paso para sacar el cómputo de caños, cables y cajas desde el plano: tramos, subidas, conductores por tramo y volumen de cajas.",
+      "imagen": "blog/img/como-calcular-canos-cables-y-cajas-a-partir-del-plano-de-la-casa.png",
+      "creada": "2026-12-16T19:13:19-03:00",
+      "publicar": "2026-12-17T19:00:00-03:00",
+      "fichas": [
+        "39",
+        "07",
+        "04",
+        "06",
+        "50",
+        "52"
+      ],
+      "palabras": 1359
     }
   ]
 }
