@@ -1,0 +1,21 @@
+Dos cargas de 2200 W pueden pedir 10 A o 20 A. La diferencia es el factor de potencia.
+
+El factor de potencia (cos φ) dice qué parte de la potencia que circula hace trabajo útil. Sirve para entender por qué un motor o un equipo con bobinas carga más los cables que una resistencia de la misma potencia.
+
+Cómo se lee:
+- P, potencia activa (W): la que hace el trabajo (calor, giro, luz).
+- Q, potencia reactiva (VAr): la que piden los campos magnéticos de motores, transformadores y bobinas. Va y viene por la línea, pero no hace trabajo útil.
+- S, potencia aparente (VA): la que realmente tienen que transportar los cables.
+- cos φ = P / S. Vale 1 como máximo: es lo ideal.
+- En monofásico: I = P / (U x cos φ). Con 2200 W a 220 V: cos φ 1 da 10 A; cos φ 0,8 da 12,5 A; cos φ 0,5 da 20 A.
+
+Lo que se olvida en obra:
+- Un cos φ bajo no hace "gastar más" al equipo: sube la corriente por los cables, y con ella las pérdidas, la caída de tensión y el calentamiento.
+- Para dimensionar cables y protecciones importa la corriente real, no solo los watts de la placa. Si el equipo informa VA, cos φ o corriente nominal, usá ese dato.
+- La corrección con capacitores es cosa de comercios, talleres e industrias con motores y tarifa con cargo por energía reactiva. Se dimensiona midiendo la instalación con un analizador de redes durante varios días, no a ojo. En una vivienda no se instala batería de capacitores.
+
+Marco: reglamentación AEA 90364 y conceptos básicos de electrotecnia.
+
+Guardalo para la próxima instalación. ¿Alguna vez mediste el cos φ de un motor en obra? Contalo en los comentarios.
+
+#electricistas #instalacioneselectricas #AEA90364 #electricidad #oficioelectrico #factordepotencia #electrotecnia #motoreselectricos
