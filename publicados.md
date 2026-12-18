@@ -100,3 +100,4 @@ La rutina lee esta lista para no repetir temas.
 - 2026-12-16 · Caños embutidos: curvas y cajas de paso · CONEXIÓN · posts/2026-12-16-canos-curvas-cajas.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=-4718241371752217550
 - 2026-12-17 · Tomacorriente en exterior: grado IP y ubicación · CONEXIÓN · posts/2026-12-17-toma-exterior.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=-4908857333066020090
 - 2026-12-18 · Factor de potencia explicado simple · CONEXIÓN · posts/2026-12-18-factor-de-potencia.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=2203970532817322921
+- 2026-12-19 · NO PROGRAMADO · fin de semana
