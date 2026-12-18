@@ -46,7 +46,7 @@ Ya publicadas a mano (no repetir): 4 protecciones de una vivienda · curvas B, C
 
 - [x] Qué le pasa al cuerpo con una descarga eléctrica: umbrales, fibrilación y por qué el diferencial salva vidas · fichas: 40, 05 → que-le-pasa-al-cuerpo-con-una-descarga-electrica-y-el-diferencial
 - [x] Cómo calcular caños, cables y cajas a partir del plano de la casa · fichas: 39, 07 → como-calcular-canos-cables-y-cajas-a-partir-del-plano-de-la-casa
-- [ ] Cómo armar el croquis de una instalación eléctrica · fichas: 39
+- [x] Cómo armar el croquis de una instalación eléctrica · fichas: 39 → como-armar-el-croquis-de-una-instalacion-electrica-paso-a-paso
 - [ ] Qué incluir en un presupuesto eléctrico para no perder plata · fichas: 42
 - [ ] Puesta en servicio de una instalación: pruebas antes de entregar la obra · fichas: 42, 12
 

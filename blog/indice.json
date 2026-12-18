@@ -464,6 +464,20 @@
         "52"
       ],
       "palabras": 1359
+    },
+    {
+      "slug": "como-armar-el-croquis-de-una-instalacion-electrica-paso-a-paso",
+      "titulo": "Cómo armar el croquis de una instalación eléctrica paso a paso",
+      "descripcion": "Croquis sin escala con cotas reales, puertas y ventanas, símbolos IRAM 2010 y rótulo: cómo dibujarlo para que cualquiera lo entienda.",
+      "imagen": "blog/img/como-armar-el-croquis-de-una-instalacion-electrica-paso-a-paso.png",
+      "creada": "2026-12-18T19:11:15-03:00",
+      "publicar": "2026-12-19T19:00:00-03:00",
+      "fichas": [
+        "39",
+        "43",
+        "44"
+      ],
+      "palabras": 1367
     }
   ]
 }
