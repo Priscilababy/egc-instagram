@@ -1,0 +1,23 @@
+El tablero seccional no arranca directo con las térmicas: primero va un corte general.
+
+El seccional reparte una parte de la instalación (una planta, un quincho, un taller). Su cabecera es lo que te permite dejar sin tensión todo ese tablero de una sola maniobra para trabajar seguro.
+
+Cómo se conecta:
+- Desde el tablero principal sale la línea seccional, protegida por su propia termomagnética bipolar.
+- En el seccional entra a la cabecera: un dispositivo de corte general con aptitud de seccionamiento. Puede ser un interruptor-seccionador bipolar, una termomagnética bipolar con los dos polos protegidos o un diferencial.
+- La cabecera corta fase y neutro. En trifásico, tetrapolar.
+- Después, cada circuito lleva su termomagnética bipolar.
+- Si la cabecera no es diferencial, los circuitos llevan diferencial de 30 mA propio o agrupado.
+- El PE llega directo a la barra del seccional y de ahí a cada circuito, sin pasar por ningún aparato.
+
+Detalles que se olvidan en obra:
+- En monofásico, nada de termomagnéticas unipolares, 1P+N ni neutro pasante: todo bipolar.
+- Entre el principal y el seccional se puede poner un diferencial de hasta 300 mA; conviene que sea selectivo (S) para que no salte antes que el de 30 mA del circuito.
+- Desde la edición 2026 de la AEA 770, el diferencial tipo AC no es apto en obra nueva: para uso general, tipo A.
+- La línea seccional mínima es de 2,5 mm².
+
+Marco: reglamentación AEA 90364-7-770 (cabecera de seccionales: cláusula 770.16.5.4 de la edición 2017). Diferencial de 30 mA en todos los circuitos terminales y todas las masas a tierra.
+
+Guardalo para la próxima instalación. ¿Qué ponés vos de cabecera en un seccional: seccionador, térmica o diferencial?
+
+#electricistas #instalacioneselectricas #AEA90364 #electricidad #oficioelectrico #tableroelectrico #tableroseccional
