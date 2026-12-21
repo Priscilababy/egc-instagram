@@ -78,7 +78,7 @@ La rutina toma el primer `[ ]` de la lista. Podés reordenar, agregar o borrar t
 - [?] CONEXIÓN · Demanda máxima simultánea de una vivienda: cómo se calcula (ficha 02, Tablas 770.8.I y 770.8.II) · 2026-12-17: con la edición 2026 vigente, los valores por circuito (60 VA × 2/3, 2200 VA, 3300 VA) solo están verificados para 2017; las fichas 50 y 52 traen la simultaneidad nueva pero no confirman esos valores. Retomar con el texto de la edición 2026.
 - [x] CONEXIÓN · Factor de potencia explicado simple (ficha 28; solo conceptos)
 - [x] CONEXIÓN · Tablero seccional: qué lleva en la cabecera (ficha 05, 770.16.5.4)
-- [ ] AIRE · CONEXIÓN · El split no enfría: qué revisar primero (ficha 20, diagnóstico por síntomas)
+- [x] AIRE · CONEXIÓN · El split no enfría: qué revisar primero (ficha 20, diagnóstico por síntomas)
 - [ ] CONEXIÓN · Cerco eléctrico: qué exige la reglamentación (fichas 10 y 30)
 - [ ] CONEXIÓN · Calefacción radiante embutida: qué pide la AEA 770 (ficha 10, 770.7.6)
 - [ ] CONEXIÓN · Protocolo de puesta a tierra SRT 900/15: qué hace el electricista (ficha 29)

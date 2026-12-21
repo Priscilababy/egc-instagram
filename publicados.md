@@ -103,3 +103,4 @@ La rutina lee esta lista para no repetir temas.
 - 2026-12-19 · NO PROGRAMADO · fin de semana
 - 2026-12-20 · NO PROGRAMADO · fin de semana
 - 2026-12-21 · Tablero seccional: qué lleva en la cabecera · CONEXIÓN · posts/2026-12-21-cabecera-seccional.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=6178437141343388496
+- 2026-12-22 · El split no enfría: qué revisar primero · CONEXIÓN (AIRE) · posts/2026-12-22-split-no-enfria.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=2274488284550351632
