@@ -1,0 +1,22 @@
+El split no enfría y el cliente ya te dice que "le falta gas". Antes de sacar los manómetros, revisá en este orden.
+
+Para qué sirve: descartar primero lo simple, que no necesita herramientas, y dejar el circuito de gas para el final. Así no recargás un equipo que solo tenía el filtro tapado.
+
+Qué revisar, en orden:
+- Control: que esté en modo frío y con una temperatura por debajo de la del ambiente.
+- Unidad interior: filtro, serpentina y turbina limpios. Con poco aire, el equipo no rinde.
+- Unidad exterior: serpentina limpia, sin nada que tape el aire, y ventilador girando.
+- Parte eléctrica: bornes firmes, tensión de alimentación y corriente con pinza, comparadas con la placa y el manual.
+- Gas: presiones de alta y de baja, comparadas con los valores del fabricante.
+
+Detalles que se olvidan en obra:
+- Con falta de gas bajan la presión de alta, la de baja y la corriente. Pero una restricción (filtro de la línea tapado, caño aplastado) da síntomas parecidos: para distinguirlas hacen falta el sobrecalentamiento y el subenfriamiento, con los valores del fabricante.
+- Si falta gas, hay una fuga. Se busca con agua jabonosa o detector, se repara y recién después se carga. Puede haber más de una.
+- Antes de limpiar o ajustar bornes, cortá la alimentación del equipo en el tablero.
+- Anotá cada medición, la causa y la solución: en la próxima visita tenés con qué comparar.
+
+Marco: manual de instalación del fabricante y buenas prácticas del oficio.
+
+Guardalo para la próxima instalación. ¿Cuál es la causa que más encontrás cuando te llaman porque "no enfría"?
+
+#aireacondicionado #refrigeracion #instaladores #split #electricistas #serviciotecnico #diagnostico
