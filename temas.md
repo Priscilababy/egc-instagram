@@ -79,7 +79,7 @@ La rutina toma el primer `[ ]` de la lista. Podés reordenar, agregar o borrar t
 - [x] CONEXIÓN · Factor de potencia explicado simple (ficha 28; solo conceptos)
 - [x] CONEXIÓN · Tablero seccional: qué lleva en la cabecera (ficha 05, 770.16.5.4)
 - [x] AIRE · CONEXIÓN · El split no enfría: qué revisar primero (ficha 20, diagnóstico por síntomas)
-- [ ] CONEXIÓN · Cerco eléctrico: qué exige la reglamentación (fichas 10 y 30)
+- [x] CONEXIÓN · Cerco eléctrico: qué exige la reglamentación (fichas 10 y 30)
 - [ ] CONEXIÓN · Calefacción radiante embutida: qué pide la AEA 770 (ficha 10, 770.7.6)
 - [ ] CONEXIÓN · Protocolo de puesta a tierra SRT 900/15: qué hace el electricista (ficha 29)
 - [ ] CONEXIÓN · Oficina o local comercial: cuándo se usa la AEA 771 y no la 770 (ficha 14)
