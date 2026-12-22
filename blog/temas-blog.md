@@ -48,9 +48,9 @@ Ya publicadas a mano (no repetir): 4 protecciones de una vivienda · curvas B, C
 - [x] Cómo calcular caños, cables y cajas a partir del plano de la casa · fichas: 39, 07 → como-calcular-canos-cables-y-cajas-a-partir-del-plano-de-la-casa
 - [x] Cómo armar el croquis de una instalación eléctrica · fichas: 39 → como-armar-el-croquis-de-una-instalacion-electrica-paso-a-paso
 - [x] Qué incluir en un presupuesto eléctrico para no perder plata · fichas: 42 → que-incluir-en-un-presupuesto-electrico-para-no-perder-plata
-- [ ] Puesta en servicio de una instalación: pruebas antes de entregar la obra · fichas: 42, 12
+- [=] Puesta en servicio de una instalación: pruebas antes de entregar la obra · fichas: 42, 12 · ya cubierto por mediciones-antes-de-entregar-una-instalacion-electrica
 
-- [ ] Símbolos eléctricos para planos de vivienda según IRAM: guía para leer y dibujar el plano · fichas: 43
+- [x] Símbolos eléctricos para planos de vivienda según IRAM: guía para leer y dibujar el plano · fichas: 43 → simbolos-electricos-para-planos-de-vivienda-segun-iram
 - [ ] Cómo presentar un plano eléctrico prolijo: formato, rótulo, escalas y cotas según normas IRAM · fichas: 44, 39
 
 - [ ] Medidas mínimas de una vivienda en CABA que todo electricista debería conocer: locales, pasillos, puertas y baños · fichas: 45
