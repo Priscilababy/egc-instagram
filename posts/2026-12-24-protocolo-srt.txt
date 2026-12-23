@@ -1,0 +1,22 @@
+Te piden "el protocolo de puesta a tierra" para un local o un taller. Medir la jabalina es solo una parte.
+
+La Resolución SRT 900/2015 fija el protocolo de uso obligatorio para medir la puesta a tierra y verificar la continuidad de las masas en lugares de trabajo: comercios, oficinas, talleres, fábricas.
+
+Cómo se hace:
+- Puesta a tierra: medís la resistencia con telurímetro y anotás el valor en ohm.
+- Masas: comprobás la continuidad desde la barra de tierra hasta cada masa y el borne de tierra de cada toma.
+- Diferenciales: verificás que disparen dentro de la corriente y el tiempo que corresponden. El botón de test no reemplaza esa medición.
+- Protocolo: cargás los datos del lugar, los valores medidos y las observaciones.
+
+Detalles que se olvidan en obra:
+- El instrumento también se documenta: marca, modelo, número de serie, fecha de la última calibración y copia del certificado.
+- Los valores tienen una validez de 12 meses. Agendá la próxima medición con el cliente.
+- Si un valor no cumple o hay una masa sin vincular a tierra, corresponde un plan de acción para adecuar la instalación. No se maquilla el número.
+
+Quién puede firmarlo depende de las incumbencias de cada título y jurisdicción: consultalo en tu colegio o consejo antes de presupuestar.
+
+Marco: Resolución SRT 900/2015 y reglamentación AEA 90364. Todas las masas a tierra y protección diferencial en los circuitos.
+
+Guardalo para la próxima medición. ¿Qué es lo que más encontrás mal: la jabalina, las masas o el diferencial?
+
+#electricistas #instalacioneselectricas #AEA90364 #electricidad #oficioelectrico #puestaatierra #SRT900
