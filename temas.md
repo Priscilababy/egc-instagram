@@ -81,7 +81,7 @@ La rutina toma el primer `[ ]` de la lista. Podés reordenar, agregar o borrar t
 - [x] AIRE · CONEXIÓN · El split no enfría: qué revisar primero (ficha 20, diagnóstico por síntomas)
 - [x] CONEXIÓN · Cerco eléctrico: qué exige la reglamentación (fichas 10 y 30)
 - [?] CONEXIÓN · Calefacción radiante embutida: qué pide la AEA 770 (ficha 10, 770.7.6) · 2026-12-24: la 770 (2017) solo remite al Anexo E de la 771 y la edición 2026 al Anexo 770-B; ninguno de los dos está en conocimiento/. La ficha 37 cubre solo pisos calefactores de baños. Pendiente de ficha.
-- [ ] CONEXIÓN · Protocolo de puesta a tierra SRT 900/15: qué hace el electricista (ficha 29)
+- [x] CONEXIÓN · Protocolo de puesta a tierra SRT 900/15: qué hace el electricista (ficha 29)
 - [ ] CONEXIÓN · Oficina o local comercial: cuándo se usa la AEA 771 y no la 770 (ficha 14)
 - [ ] AIRE · CONEXIÓN · Frigorías, BTU y kW: cómo se convierten (ficha 15)
 - [ ] CONEXIÓN · Distancia de la instalación eléctrica a las cañerías de gas (ficha 08, 770.17)
