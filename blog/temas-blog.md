@@ -53,7 +53,7 @@ Ya publicadas a mano (no repetir): 4 protecciones de una vivienda · curvas B, C
 - [=] Puesta en servicio de una instalación: pruebas antes de entregar la obra · fichas: 42, 12 · ya cubierto por mediciones-antes-de-entregar-una-instalacion-electrica
 
 - [x] Símbolos eléctricos para planos de vivienda según IRAM: guía para leer y dibujar el plano · fichas: 43 → simbolos-electricos-para-planos-de-vivienda-segun-iram
-- [ ] Cómo presentar un plano eléctrico prolijo: formato, rótulo, escalas y cotas según normas IRAM · fichas: 44, 39
+- [x] Cómo presentar un plano eléctrico prolijo: formato, rótulo, escalas y cotas según normas IRAM · fichas: 44, 39 → como-presentar-un-plano-electrico-formato-rotulo-escalas-y-cotas
 
 - [ ] Medidas mínimas de una vivienda en CABA que todo electricista debería conocer: locales, pasillos, puertas y baños · fichas: 45
 - [ ] Medidas mínimas de una vivienda: Córdoba vs. CABA, qué cambia para el plano eléctrico · fichas: 46, 45

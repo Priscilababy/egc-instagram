@@ -505,6 +505,19 @@
         "08"
       ],
       "palabras": 1352
+    },
+    {
+      "slug": "como-presentar-un-plano-electrico-formato-rotulo-escalas-y-cotas",
+      "titulo": "Cómo presentar un plano eléctrico prolijo: formato, rótulo, escalas y cotas según IRAM",
+      "descripcion": "Qué hoja usar, qué datos lleva el rótulo, qué escala conviene para una casa y cómo acotar un plano eléctrico según las normas IRAM.",
+      "imagen": "blog/img/como-presentar-un-plano-electrico-formato-rotulo-escalas-y-cotas.png",
+      "creada": "2026-12-24T19:10:33-03:00",
+      "publicar": "2026-12-25T19:00:00-03:00",
+      "fichas": [
+        "44",
+        "39"
+      ],
+      "palabras": 1213
     }
   ]
 }
