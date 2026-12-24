@@ -1,0 +1,23 @@
+Te llaman para una oficina o un local y calculás todo con la 770. Ojo: esa es la reglamentación de viviendas.
+
+Para oficinas y locales individuales se usa la AEA 90364-7-771. La edición es de 2006 y sigue vigente.
+
+Cómo se decide:
+- Vivienda con cabecera de hasta 63 A, cortocircuito presunto de hasta 10 kA y fácil evacuación (BD1), con usuarios BA2: AEA 90364-7-770.
+- Vivienda que no cumple alguna de esas condiciones: AEA 90364-7-771.
+- Oficina o local individual: AEA 90364-7-771, sin tope de corriente.
+
+Qué cambia en la obra con la 771:
+- La alimentación de llaves y los retornos van en 1,5 mm² como mínimo (Tabla 771.13.I). En la 770 el mínimo es 1 mm².
+- El TUE admite hasta 12 bocas (Tabla 771.7.I).
+- En el salón general va una boca de iluminación y una de tomas cada 9 m² (Tabla 771.8.VI).
+
+Detalle que se olvida: si la oficina o el local está en un edificio proyectado como vivienda, el grado de electrificación sale de las tablas de vivienda (771.8.3.1).
+
+Lo que no cambia: diferencial de 30 mA en los circuitos de iluminación y tomas, y todas las masas a tierra.
+
+Marco: reglamentación AEA 90364, partes 7-770 y 7-771. Las condiciones de alcance de la 770 son las de la edición 2017; en obra nueva, confirmalas con el texto de la edición 2026.
+
+Guardalo para la próxima instalación. ¿Qué te toca más seguido: viviendas, oficinas o locales?
+
+#electricistas #instalacioneselectricas #AEA90364 #electricidad #oficioelectrico #AEA771 #localescomerciales
