@@ -7,10 +7,11 @@ Para cambiar el orden, mové las líneas. Para sumar temas, agregalos con sus fi
 
 Ya publicadas a mano (no repetir): 4 protecciones de una vivienda · curvas B, C y D · baños y duchas (701) · interruptor diferencial · llave de combinación y de cruce · repartidor tetrapolar · intensidad admisible · agrupar circuitos en una cañería.
 
+**Regla permanente (24-dic-2026): nada de splits ni de aire acondicionado.** No es el campo de EGC. No crees placas, notas ni textos sobre instalación, circuito, mantenimiento, diagnóstico, gases, frigorías o presupuesto de estos equipos. No sumes temas de ese tipo a las listas. Si aparece uno, salteálo y tomá el siguiente. Las fichas 15 a 20 y 22 quedan solo como archivo: no son fuente de publicaciones.
+
 ## Electricidad
 - [x] ¿Qué sección de cable va en cada circuito de una vivienda? · fichas: 02, 04 → que-seccion-de-cable-va-en-cada-circuito-de-una-vivienda
 - [ ] Caída de tensión en una instalación domiciliaria: cómo se calcula y cuál es el límite · fichas: 04
-- [ ] ¿Qué circuito y qué protección lleva un aire acondicionado split? · fichas: 14, 18
 - [ ] Puesta a tierra en una vivienda: jabalina, 40 Ω y cable de 4 mm² · fichas: 06
 - [ ] Colores de los cables según la AEA: fase, neutro, tierra y retornos · fichas: 03
 - [ ] IUG, TUG y TUE: qué es cada circuito y qué puede alimentar · fichas: 02
@@ -39,10 +40,3 @@ Ya publicadas a mano (no repetir): 4 protecciones de una vivienda · curvas B, C
 - [ ] Factor de servicio de un motor: qué es, cómo se calcula y por qué no es potencia extra · fichas: 82, 25
 - [ ] Grado de protección IP en motores: cómo leerlo y cuál elegir según el ambiente · fichas: 82, 41
 
-## Aire acondicionado
-- [ ] Instalación de un split: distancias, ménsulas y desagote bien hechos · fichas: 16
-- [ ] Vacío en un split: bomba, tiempo y vacuómetro · fichas: 17
-- [ ] Abocardado y torque en las cañerías de un split · fichas: 17
-- [ ] R-22, R-410A y R-32: qué dice la normativa y cómo se trabaja con cada gas · fichas: 19
-- [ ] Mantenimiento de un split: rutina y diagnóstico por síntomas · fichas: 20
-- [ ] Cómo presupuestar la instalación de un split · fichas: 22

@@ -42,6 +42,7 @@ Si da `NO TOCA`, terminá la parte del blog sin hacer nada y no la menciones en 
 
 ### B1. Elegir el tema
 - Tomá el **primer tema `[ ]`** de `blog/temas-blog.md`.
+- **Regla permanente (24-dic-2026): nada de splits ni de aire acondicionado.** No es el campo de EGC. No crees placas, notas ni textos sobre instalación, circuito, mantenimiento, diagnóstico, gases, frigorías o presupuesto de estos equipos. No sumes temas de ese tipo a las listas. Si aparece uno, salteálo y tomá el siguiente. Las fichas 15 a 20 y 22 quedan solo como archivo: no son fuente de publicaciones.
 - Revisá que no esté ya publicado en el blog: `curl -s https://egc.globalepika.net.ar/blog/sitemap.xml` (y las notas de `blog/indice.json`). Si se repite, marcalo `[=]` y pasá al siguiente.
 
 ### B2. Verificar la parte técnica
@@ -72,7 +73,7 @@ Archivo `blog/notas/<slug>.md`.
 | Tableros, diferenciales, barra de tierra | `[tablero en EGC](https://egc.globalepika.net.ar/tablero-electrico/)` y/o `[esquema unifilar](https://egc.globalepika.net.ar/esquema-unifilar/)` |
 | Puesta a tierra, mediciones, SRT 900/15 | `[protocolo SRT 900/15 en EGC](https://egc.globalepika.net.ar/protocolo-puesta-a-tierra-srt-900-15/)` |
 | Mantenimiento, garantía, entrega del trabajo | `[constancia de garantía](https://egc.globalepika.net.ar/garantia-trabajos-electricos/)` |
-| Aire acondicionado, presupuestos en general | `[EGC](https://egc.globalepika.net.ar/)` |
+| Presupuestos en general | `[EGC](https://egc.globalepika.net.ar/)` |
 
 ### B4. Portada
 - Generá una placa 1080 × 1350 con `generador/placa.py` (mismo estilo que Instagram): el título corto de la nota en el encabezado y un esquema simple o el mensaje clave en el recuadro amarillo. Guardala en `blog/img/<slug>.png`.

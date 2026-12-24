@@ -4,6 +4,8 @@ Formato: `[ ]` pendiente · `[x]` publicado · `[?]` no se pudo verificar (anota
 Tipo: **CONEXIÓN** = cómo se conecta · **MAL/BIEN** = error común.
 La rutina toma el primer `[ ]` de la lista. Podés reordenar, agregar o borrar temas cuando quieras.
 
+**Regla permanente (24-dic-2026): nada de splits ni de aire acondicionado.** No es el campo de EGC. No crees placas, notas ni textos sobre instalación, circuito, mantenimiento, diagnóstico, gases, frigorías o presupuesto de estos equipos. No sumes temas de ese tipo a las listas. Si aparece uno, salteálo y tomá el siguiente. Las fichas 15 a 20 y 22 quedan solo como archivo: no son fuente de publicaciones.
+
 - [x] CONEXIÓN · Fotocélula para luz exterior (fase, neutro, retorno a la luminaria)
 - [x] MAL/BIEN · La llave corta la fase, nunca el neutro (portalámparas con tensión con la luz apagada)
 - [x] CONEXIÓN · Automático de escalera: varios pulsadores y un temporizador en el tablero
@@ -83,7 +85,6 @@ La rutina toma el primer `[ ]` de la lista. Podés reordenar, agregar o borrar t
 - [?] CONEXIÓN · Calefacción radiante embutida: qué pide la AEA 770 (ficha 10, 770.7.6) · 2026-12-24: la 770 (2017) solo remite al Anexo E de la 771 y la edición 2026 al Anexo 770-B; ninguno de los dos está en conocimiento/. La ficha 37 cubre solo pisos calefactores de baños. Pendiente de ficha.
 - [x] CONEXIÓN · Protocolo de puesta a tierra SRT 900/15: qué hace el electricista (ficha 29)
 - [ ] CONEXIÓN · Oficina o local comercial: cuándo se usa la AEA 771 y no la 770 (ficha 14)
-- [ ] AIRE · CONEXIÓN · Frigorías, BTU y kW: cómo se convierten (ficha 15)
 - [ ] CONEXIÓN · Distancia de la instalación eléctrica a las cañerías de gas (ficha 08, 770.17)
 
 ## Temas nuevos · noviembre 2026 · baños, cocinas y lavaderos (ficha 37, AEA 90364-7-701 ed. 2012)

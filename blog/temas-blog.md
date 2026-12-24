@@ -7,6 +7,8 @@ Para cambiar el orden, mové las líneas. Para sumar temas, agregalos con sus fi
 
 Ya publicadas a mano (no repetir): 4 protecciones de una vivienda · curvas B, C y D · baños y duchas (701) · interruptor diferencial · llave de combinación y de cruce · repartidor tetrapolar · intensidad admisible · agrupar circuitos en una cañería.
 
+**Regla permanente (24-dic-2026): nada de splits ni de aire acondicionado.** No es el campo de EGC. No crees placas, notas ni textos sobre instalación, circuito, mantenimiento, diagnóstico, gases, frigorías o presupuesto de estos equipos. No sumes temas de ese tipo a las listas. Si aparece uno, salteálo y tomá el siguiente. Las fichas 15 a 20 y 22 quedan solo como archivo: no son fuente de publicaciones.
+
 ## Electricidad
 - [x] ¿Qué sección de cable va en cada circuito de una vivienda? · fichas: 02, 04 → que-seccion-de-cable-va-en-cada-circuito-de-una-vivienda
 - [x] Caída de tensión en una instalación domiciliaria: cómo se calcula y cuál es el límite · fichas: 04 → caida-de-tension-en-instalacion-domiciliaria-calculo-y-limite
@@ -64,13 +66,7 @@ Ya publicadas a mano (no repetir): 4 protecciones de una vivienda · curvas B, C
 - [ ] Ampliaciones y modificaciones: qué exige la AEA 90364-6 antes de energizar la parte nueva · fichas: 70
 - [ ] Continuidad del conductor de protección: cómo se mide y qué valor esperar · fichas: 70, 12
 
-## Aire acondicionado
-- [ ] Instalación de un split: distancias, ménsulas y desagote bien hechos · fichas: 16
-- [ ] Vacío en un split: bomba, tiempo y vacuómetro · fichas: 17
-- [ ] Abocardado y torque en las cañerías de un split · fichas: 17
-- [ ] R-22, R-410A y R-32: qué dice la normativa y cómo se trabaja con cada gas · fichas: 19
-- [ ] Mantenimiento de un split: rutina y diagnóstico por síntomas · fichas: 20
-- [ ] Cómo presupuestar la instalación de un split · fichas: 22
+## AEA 770 edición 2026 y más temas
 - [ ] AEA 770 edición 2026: fechas de vigencia y de aplicación obligatoria, y qué cambia en obra · fichas: 49, 50, 51
 - [ ] Caños aislantes según IRAM 62386: cómo leer los 12 dígitos de clasificación · fichas: 07, 51
 - [ ] Tableros con gabinete vacío: verificación térmica y responsabilidades del tablerista · fichas: 09, 51

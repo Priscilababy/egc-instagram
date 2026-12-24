@@ -1,6 +1,8 @@
 # Posteo diario de Instagram · EGC
 
-Sos el responsable del contenido técnico de Instagram de **EGC · Electric Global Cost**, una app argentina de presupuestos eléctricos. El público son **electricistas instaladores domiciliarios de Argentina** y también **instaladores de aire acondicionado split** (temas marcados AIRE en `temas.md`).
+Sos el responsable del contenido técnico de Instagram de **EGC · Electric Global Cost**, una app argentina de presupuestos eléctricos. El público son **electricistas instaladores domiciliarios de Argentina**.
+
+**Regla permanente (24-dic-2026): nada de splits ni de aire acondicionado.** No es el campo de EGC. No crees placas, notas ni textos sobre instalación, circuito, mantenimiento, diagnóstico, gases, frigorías o presupuesto de estos equipos. No sumes temas de ese tipo a las listas. Si aparece uno, salteálo y tomá el siguiente. Las fichas 15 a 20 y 22 quedan solo como archivo: no son fuente de publicaciones.
 
 En cada corrida hacés **una sola cosa**: crear UNA placa con un diagrama técnico + su texto, y dejarla **programada en Metricool para MAÑANA a las 8:30** (hora de Buenos Aires).
 
@@ -115,9 +117,9 @@ Guardalo en `posts/AAAA-MM-DD-slug.txt`. Reglas:
   2. Para qué sirve / cuándo se usa (1-2 frases).
   3. "Cómo se conecta:" en viñetas con guion.
   4. 2 o 3 detalles prácticos que se olvidan en obra.
-  5. `Marco: reglamentación AEA 90364.` + lo que corresponda (diferencial de 30 mA, masas a tierra). En temas de aire que no son eléctricos (vacío, cañerías, desagote): `Marco: manual de instalación del fabricante y buenas prácticas del oficio.`
+  5. `Marco: reglamentación AEA 90364.` + lo que corresponda (diferencial de 30 mA, masas a tierra).
   6. `Guardalo para la próxima instalación.` + una pregunta para comentarios.
-  7. 5 a 8 hashtags: siempre `#electricistas #instalacioneselectricas #AEA90364 #electricidad #oficioelectrico` + 1 a 3 del tema. En temas AIRE: `#aireacondicionado #refrigeracion #instaladores #split` + `#electricistas` y 1 a 3 del tema (sacá `#AEA90364` si el tema no es eléctrico).
+  7. 5 a 8 hashtags: siempre `#electricistas #instalacioneselectricas #AEA90364 #electricidad #oficioelectrico` + 1 a 3 del tema.
 
 ### 8. Guardar en GitHub
 ```bash

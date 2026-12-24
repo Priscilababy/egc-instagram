@@ -3,6 +3,7 @@
 Formato: `[ ]` pendiente · `[x]` publicado. Se toma el primer `[ ]`.
 Fuente única de lo que hace la app: la landing https://egc.globalepika.net.ar/ y sus páginas de función.
 No prometer nada que la landing no diga. No usar la palabra AAIERIC.
+**Regla permanente (24-dic-2026): nada de splits ni de aire acondicionado.** No es el campo de EGC. No crees placas, notas ni textos sobre instalación, circuito, mantenimiento, diagnóstico, gases, frigorías o presupuesto de estos equipos. No sumes temas de ese tipo a las listas. Si aparece uno, salteálo y tomá el siguiente. Las fichas 15 a 20 y 22 quedan solo como archivo: no son fuente de publicaciones.
 
 - [x] Tablero y unifilar: cargás los circuitos, EGC dibuja el unifilar (PDF de 2 hojas, IRAM 2010 / IEC 60617)
 - [x] Presupuesto por WhatsApp en minutos: PDF con tu logo, tu matrícula y qué incluye el precio
@@ -20,7 +21,7 @@ No prometer nada que la landing no diga. No usar la palabra AAIERIC.
 - [x] Ítems que se escapan y se comen la ganancia: visita, canalización a la vista, imprevistos
 - [x] Qué incluye y qué no incluye el precio, escrito en el PDF: menos discusiones después
 - [ ] Clientes y obras: cada cliente con sus presupuestos, protocolos, obras y saldos
-- [ ] Listas ya cargadas (Electricidad y Aire) y las tuyas: importás la planilla del proveedor desde Excel
+- [ ] Lista de Electricidad ya cargada y las tuyas: importás la planilla del proveedor desde Excel
 - [ ] Tareas rápidas: los trabajos más comunes se suman con un toque
 - [ ] Celular en la obra, computadora en la oficina: la misma cuenta, sincronizada
 - [ ] Soporte de una persona que conoce el oficio, por WhatsApp, el mismo día hábil
