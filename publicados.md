@@ -106,3 +106,4 @@ La rutina lee esta lista para no repetir temas.
 - 2026-12-22 · El split no enfría: qué revisar primero · CONEXIÓN (AIRE) · posts/2026-12-22-split-no-enfria.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=2274488284550351632
 - 2026-12-23 · Cerco eléctrico: qué exige la reglamentación · CONEXIÓN · posts/2026-12-23-cerca-electrica.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=-4959628768836629487
 - 2026-12-24 · Protocolo de puesta a tierra SRT 900/15: qué hace el electricista · CONEXIÓN · posts/2026-12-24-protocolo-srt.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=7558684660409191818
+- 2026-12-25 · Oficina o local comercial: cuándo se usa la AEA 771 y no la 770 · CONEXIÓN · posts/2026-12-25-aea-770-o-771.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=-8283669298223755355
