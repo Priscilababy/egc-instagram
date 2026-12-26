@@ -14,3 +14,4 @@
 - 2026-12-05 14:51 · ERROR · `2026-12-05-1000-com-garantia` · 400: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","fbtrace_id":"AUXrXg5V7D8Wc3LbwJhb8cr"}}
 - 2026-12-08 23:08 · ERROR · `2026-12-08-1900-com-presupuesto-rapido` · 400: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","fbtrace_id":"ALiWk97aVYeIOjCKOl4rIVY"}}
 - 2026-12-24 23:18 · ERROR · `2026-12-24-1900-com-items-que-se-escapan` · 400: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","fbtrace_id":"AcYDFfU4ktn_f7dvaWAtEXe"}}
+- 2026-12-26 12:36 · ERROR · `2026-12-26-1000-com-que-incluye-el-precio` · 400: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","fbtrace_id":"ArD4po4T157H4r1bcZPzDp7"}}
