@@ -109,3 +109,4 @@ La rutina lee esta lista para no repetir temas.
 - 2026-12-25 · Oficina o local comercial: cuándo se usa la AEA 771 y no la 770 · CONEXIÓN · posts/2026-12-25-aea-770-o-771.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=-8283669298223755355
 - 2026-12-26 · NO PROGRAMADO · fin de semana
 - 2026-12-27 · NO PROGRAMADO · fin de semana
+- 2026-12-28 · Distancia de la instalación eléctrica a las cañerías de gas · CONEXIÓN · posts/2026-12-28-distancia-gas.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=-8606834178774971028
