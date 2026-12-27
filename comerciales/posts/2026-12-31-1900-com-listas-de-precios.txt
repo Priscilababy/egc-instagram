@@ -1,0 +1,16 @@
+El proveedor te manda la planilla de precios y vos seguís copiando ítem por ítem a mano.
+
+Pasar una lista renglón por renglón lleva tiempo, y un número mal copiado termina en el presupuesto.
+
+Cómo funciona:
+- EGC ya trae cargada la Lista de Electricidad.
+- Además podés tener tus propias listas.
+- La planilla del proveedor la importás desde Excel.
+
+Un detalle: no arrancás con la app vacía. La Lista de Electricidad ya está adentro y las tuyas se suman.
+
+Probala 30 días gratis, sin tarjeta. El link está en la bio.
+
+¿Cómo te pasa los precios tu proveedor: Excel, PDF o por teléfono?
+
+#electricistas #instalacioneselectricas #presupuestos #listadeprecios #materialeselectricos #EGC

@@ -21,7 +21,7 @@ No prometer nada que la landing no diga. No usar la palabra AAIERIC.
 - [x] Ítems que se escapan y se comen la ganancia: visita, canalización a la vista, imprevistos
 - [x] Qué incluye y qué no incluye el precio, escrito en el PDF: menos discusiones después
 - [x] Clientes y obras: cada cliente con sus presupuestos, protocolos, obras y saldos
-- [ ] Lista de Electricidad ya cargada y las tuyas: importás la planilla del proveedor desde Excel
+- [x] Lista de Electricidad ya cargada y las tuyas: importás la planilla del proveedor desde Excel
 - [ ] Tareas rápidas: los trabajos más comunes se suman con un toque
 - [ ] Celular en la obra, computadora en la oficina: la misma cuenta, sincronizada
 - [ ] Soporte de una persona que conoce el oficio, por WhatsApp, el mismo día hábil

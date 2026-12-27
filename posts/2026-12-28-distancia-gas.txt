@@ -1,0 +1,19 @@
+El gasista deja la llave de la cocina justo al lado de tu caja. ¿Quién la corre? Mejor resolverlo antes de amurar.
+
+La AEA 90364-7-770 fija una separación mínima entre la instalación eléctrica y la de gas dentro de la vivienda. Se define en la etapa de canaletas, cuando mover una caja todavía es fácil.
+
+Cómo se ubica:
+- Tableros y cajas: a 50 cm o más de las bocas de salida y de las llaves de gas.
+- Cuentan todas las cajas: tomas, llaves, luces, paso, registro y derivación.
+- El tablero, además, va en un lugar seco, de fácil acceso y alejado de agua, gas y cloacas.
+
+Detalles que se olvidan en obra:
+- Pedí la ubicación de cocina, calefón, termotanque y estufas con sus llaves de gas, y marcá los 50 cm en la pared antes de picar.
+- La cañería de gas no es una jabalina: nunca se usa como electrodo de puesta a tierra.
+- El gabinete del medidor eléctrico en el frente es otro tema: ahí mandan las distancias al gas que pide tu distribuidora.
+
+Marco: reglamentación AEA 90364-7-770, edición 2017, cláusula 770.17. Los resúmenes de cambios de la edición 2026 que relevamos no informan modificaciones en este punto. Para la instalación de gas, consultá al gasista matriculado. Circuitos con diferencial de 30 mA y masas a tierra.
+
+Guardalo para la próxima instalación. ¿Te tocó correr una caja por culpa de una llave de gas?
+
+#electricistas #instalacioneselectricas #AEA90364 #electricidad #oficioelectrico #obraelectrica #cocina
