@@ -56,7 +56,7 @@ Ya publicadas a mano (no repetir): 4 protecciones de una vivienda · curvas B, C
 - [x] Cómo presentar un plano eléctrico prolijo: formato, rótulo, escalas y cotas según normas IRAM · fichas: 44, 39 → como-presentar-un-plano-electrico-formato-rotulo-escalas-y-cotas
 
 - [x] Medidas mínimas de una vivienda en CABA que todo electricista debería conocer: locales, pasillos, puertas y baños · fichas: 45 → medidas-minimas-de-una-vivienda-en-caba-para-el-plano-electrico
-- [ ] Medidas mínimas de una vivienda: Córdoba vs. CABA, qué cambia para el plano eléctrico · fichas: 46, 45
+- [x] Medidas mínimas de una vivienda: Córdoba vs. CABA, qué cambia para el plano eléctrico · fichas: 46, 45 → medidas-minimas-de-una-vivienda-cordoba-vs-caba-plano-electrico
 - [ ] Dónde se puede canalizar y dónde no: medianeras, muros privativos, pilares y tabiques de HCCA en CABA · fichas: 48, 47
 - [ ] Resistencia de aislación: cómo se mide y cuál es el mínimo según la AEA · fichas: 70, 12
 - [ ] Tiempos de disparo del interruptor diferencial: qué dice la tabla 613.II · fichas: 70, 05
