@@ -16,3 +16,4 @@
 - 2026-12-24 23:18 · ERROR · `2026-12-24-1900-com-items-que-se-escapan` · 400: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","fbtrace_id":"AcYDFfU4ktn_f7dvaWAtEXe"}}
 - 2026-12-26 12:36 · ERROR · `2026-12-26-1000-com-que-incluye-el-precio` · 400: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","fbtrace_id":"ArD4po4T157H4r1bcZPzDp7"}}
 - 2026-12-29 21:19 · ERROR · `2026-12-29-1900-com-clientes-y-obras` · 400: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","fbtrace_id":"A_SE1qVOSKik_Lbhc_Z6bHm"}}
+- 2026-12-31 19:50 · ERROR · `2026-12-31-1900-com-listas-de-precios` · 400: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","fbtrace_id":"Agm2ZLQHg9AzMgJrt4y7QFq"}}
