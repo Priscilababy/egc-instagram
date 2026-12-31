@@ -89,7 +89,7 @@ La rutina toma el primer `[ ]` de la lista. Podés reordenar, agregar o borrar t
 
 ## Temas nuevos · noviembre 2026 · baños, cocinas y lavaderos (ficha 37, AEA 90364-7-701 ed. 2012)
 
-- [ ] CONEXIÓN · Zonas 0, 1, 2 y 3 del baño con sus medidas: 2,25 m de alto, 0,60 m de zona 2 y el resto zona 3 (ficha 37, 701.30)
+- [x] CONEXIÓN · Zonas 0, 1, 2 y 3 del baño con sus medidas: 2,25 m de alto, 0,60 m de zona 2 y el resto zona 3 (ficha 37, 701.30)
 - [ ] MAL/BIEN · Tomacorriente de 220 V al lado de la ducha (zona 1 o 2) vs. en zona 3 (ficha 37, 701.512.4)
 - [ ] MAL/BIEN · Termotanque eléctrico enchufado a una toma vs. conexión fija sin ficha (ficha 37, 701.55.7)
 - [ ] CONEXIÓN · Zona 1 de la pileta de cocina: 0,15 m desde el borde, radio de 0,40 m desde la canilla y 0,40 m sobre la mesada (ficha 37, figura B.6; no afirmar zona 2 en cocina)
