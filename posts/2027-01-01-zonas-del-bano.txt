@@ -1,0 +1,21 @@
+Un toma del baño puede quedar mal ubicado por 10 centímetros. Antes de picar, marcá las cuatro zonas en la pared.
+
+La AEA 90364-7-701 divide el baño en zonas según la cercanía al agua. De la zona depende qué podés instalar y con qué grado de protección.
+
+Cómo se miden, en una bañera con duchador fijo:
+- Zona 0: el interior de la bañera, donde se junta el agua.
+- Zona 1: el contorno de la bañera, desde el piso hasta 2,25 m por encima de su fondo. Si la salida de agua está más alta, la zona llega hasta ahí. El espacio debajo de la bañera también es zona 1.
+- Zona 2: una franja de 0,60 m por fuera de la zona 1, desde el piso hasta el cielorraso.
+- Zona 3: todo el resto del baño. Las llaves y los tomas de 220 V van solo acá.
+
+Detalles que se olvidan en obra:
+- Con duchador móvil cambia la medida: la zona 1 se toma a 1,20 m desde la conexión del flexible.
+- En una ducha sin receptáculo y con duchador fijo, la zona 1 llega a 0,60 m en horizontal desde la flor.
+- La mampara móvil no limita las zonas. Un tabique fijo de menos de 2,25 m de alto, tampoco.
+- El tablero no va dentro del baño, en ninguna zona.
+
+Marco: reglamentación AEA 90364-7-701, edición 2012, cláusulas 701.30 y 701.512.4. Todos los circuitos terminales del baño con diferencial de 30 mA o menos, masas a tierra y conexión equipotencial suplementaria.
+
+Guardalo para la próxima instalación. ¿Te encontraste con un toma pegado a la ducha? ¿Cómo lo resolviste?
+
+#electricistas #instalacioneselectricas #AEA90364 #electricidad #oficioelectrico #baño #obraelectrica
