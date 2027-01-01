@@ -58,7 +58,7 @@ Ya publicadas a mano (no repetir): 4 protecciones de una vivienda · curvas B, C
 - [x] Medidas mínimas de una vivienda en CABA que todo electricista debería conocer: locales, pasillos, puertas y baños · fichas: 45 → medidas-minimas-de-una-vivienda-en-caba-para-el-plano-electrico
 - [x] Medidas mínimas de una vivienda: Córdoba vs. CABA, qué cambia para el plano eléctrico · fichas: 46, 45 → medidas-minimas-de-una-vivienda-cordoba-vs-caba-plano-electrico
 - [x] Dónde se puede canalizar y dónde no: medianeras, muros privativos, pilares y tabiques de HCCA en CABA · fichas: 48, 47 → donde-se-puede-canalizar-medianeras-muros-pilares-y-hcca-en-caba
-- [ ] Resistencia de aislación: cómo se mide y cuál es el mínimo según la AEA · fichas: 70, 12
+- [x] Resistencia de aislación: cómo se mide y cuál es el mínimo según la AEA · fichas: 70, 12 → resistencia-de-aislacion-como-se-mide-y-cual-es-el-minimo-segun-la-aea
 - [ ] Tiempos de disparo del interruptor diferencial: qué dice la tabla 613.II · fichas: 70, 05
 - [ ] Revisión periódica de la instalación eléctrica en consorcios: cada 3 años y quién responde · fichas: 70
 - [ ] Manual de operaciones: qué documentación se le entrega al cliente al terminar la obra · fichas: 70

@@ -114,3 +114,4 @@ La rutina lee esta lista para no repetir temas.
 - 2026-12-30 · NO PROGRAMADO · cupo de 20 del mes cubierto
 - 2026-12-31 · NO PROGRAMADO · cupo de 20 del mes cubierto
 - 2027-01-01 · Zonas 0, 1, 2 y 3 del baño con sus medidas · CONEXIÓN · posts/2027-01-01-zonas-del-bano.png · https://app.metricool.com/planner/calendar?blogId=7073274&openWithPostUuid=8618129559261823231
+- 2027-01-02 · NO PROGRAMADO · fin de semana

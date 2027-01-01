@@ -23,7 +23,7 @@ No prometer nada que la landing no diga. No usar la palabra AAIERIC.
 - [x] Clientes y obras: cada cliente con sus presupuestos, protocolos, obras y saldos
 - [x] Lista de Electricidad ya cargada y las tuyas: importás la planilla del proveedor desde Excel
 - [x] Tareas rápidas: los trabajos más comunes se suman con un toque
-- [ ] Celular en la obra, computadora en la oficina: la misma cuenta, sincronizada
+- [x] Celular en la obra, computadora en la oficina: la misma cuenta, sincronizada
 - [ ] Soporte de una persona que conoce el oficio, por WhatsApp, el mismo día hábil
 - [ ] Un solo plan con todas las funciones, sin permanencia, te das de baja desde la app
 - [ ] Simulador de puesta a tierra gratis (no requiere cuenta): egc.globalepika.net.ar/simulador-puesta-a-tierra

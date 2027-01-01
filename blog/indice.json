@@ -563,6 +563,19 @@
         "07"
       ],
       "palabras": 1243
+    },
+    {
+      "slug": "resistencia-de-aislacion-como-se-mide-y-cual-es-el-minimo-segun-la-aea",
+      "titulo": "Resistencia de aislación: cómo se mide y cuál es el mínimo según la AEA",
+      "descripcion": "Megóhmetro a 500 V de continua y 1 MΩ como mínimo en circuitos de 220 V: qué desconectar, entre qué cables medir y qué hacer si da bajo.",
+      "imagen": "blog/img/resistencia-de-aislacion-como-se-mide-y-cual-es-el-minimo-segun-la-aea.png",
+      "creada": "2027-01-01T19:10:29-03:00",
+      "publicar": "2027-01-02T19:00:00-03:00",
+      "fichas": [
+        "70",
+        "12"
+      ],
+      "palabras": 1163
     }
   ]
 }
